@@ -62,7 +62,7 @@ img { max-width: 100%; }
   border-image: linear-gradient(90deg, var(--yellow), var(--orange), var(--red), var(--magenta), var(--purple), var(--green), var(--teal), var(--blue)) 1;
 }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
-.brand-logo { width: 52px; height: 52px; object-fit: contain; }
+.brand-logo { height: 44px; width: auto; object-fit: contain; }
 .brand-name { font-family: "Fredoka", sans-serif; font-weight: 700; font-size: 1.05rem; line-height: 1.05; }
 .brand-name em { font-style: normal; font-size: 0.82rem; color: var(--ink-soft); letter-spacing: 0.06em; }
 
