@@ -303,6 +303,9 @@ main {
 .reveal.visible { opacity: 1; transform: none; }
 
 /* ---------- responsive ---------- */
+@media (max-width: 1230px) {
+  .brand-name { display: none; }
+}
 @media (max-width: 860px) {
   .about-grid, .program-grid, .steps { grid-template-columns: 1fr; }
   .why-grid { grid-template-columns: 1fr 1fr; }
