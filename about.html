@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us & Our History | Kaleidoscope Of Learning</title>
+<meta name="description" content="The story of Kaleidoscope Of Learning — how a little yellow house became the happiest preschool & after school in Storybook Springs.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="shapes" aria-hidden="true">
+  <span class="shape star s1"></span><span class="shape dot s2"></span>
+  <span class="shape star s3"></span><span class="shape dot s4"></span>
+  <span class="shape star s5"></span><span class="shape dot s6"></span>
+  <span class="shape star s7"></span>
+</div>
+<div class="weather-bar" id="weatherBar" role="status">
+  <span>❄️ <strong>Weather watch:</strong> Flurries possible tonight, but we're open regular hours tomorrow.
+  Any weather closing posts here and in <a href="announcements.html">announcements</a> by 6:00 AM.</span>
+  <button class="wb-close" id="wbClose" aria-label="Dismiss weather alert">×</button>
+</div>
+<header class="site-header" id="top">
+  <a class="brand" href="index.html">
+    <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="brand-logo">
+    <span class="brand-name">Kaleidoscope<br><em>of Learning</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html" class=active>About</a>
+    <a href="classrooms.html">Classrooms</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="parent-portal.html">Parents</a>
+    <a href="staff-portal.html">Staff</a>
+    <a href="contact.html">Contact</a>
+    <a href="enroll.html" class="nav-cta">Enroll</a>
+  </nav>
+  <div class="hdr-btns">
+    <button class="allmenu-btn" id="bigMenuBtn" aria-label="Open full site menu">☰ Menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="big-menu" id="bigMenu" aria-hidden="true">
+  <div class="big-menu-card">
+    <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+    <div class="bm-head">
+      <img src="assets/logo.png" alt="" class="bm-logo">
+      <p>Every page, one happy menu 🌈</p>
+    </div>
+    <div class="big-menu-grid">
+      <div class="bm-group">
+        <h4>Discover</h4>
+        <ul>
+        <li><a href="index.html">Home & Welcome</a></li>
+        <li><a href="about.html">About Us & Our History</a></li>
+        <li><a href="classrooms.html">Classroom Pages</a></li>
+        <li><a href="teachers.html">Teacher Profiles</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="tour.html">Virtual Daycare Tour</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Parents</h4>
+        <ul>
+        <li><a href="parent-portal.html">Parent Login Portal</a></li>
+        <li><a href="announcements.html">Parent Announcements</a></li>
+        <li><a href="calendar.html">Calendar of Events</a></li>
+        <li><a href="lunch-menu.html">Weekly Lunch Menu</a></li>
+        <li><a href="schedule.html">Daily Classroom Schedule</a></li>
+        <li><a href="tuition.html">Tuition & Payments</a></li>
+        <li><a href="birthdays.html">Birthday Calendar</a></li>
+        <li><a href="field-trips.html">Field Trip Information</a></li>
+        <li><a href="graduation.html">Graduation Ceremony</a></li>
+        <li><a href="newsletters.html">Weekly Newsletters</a></li>
+        <li><a href="report-cards.html">Student Report Cards</a></li>
+        <li><a href="activity-reports.html">Daily Activity Reports</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Staff</h4>
+        <ul>
+        <li><a href="staff-portal.html">Staff Login Portal</a></li>
+        <li><a href="dashboard.html">Director Dashboard</a></li>
+        <li><a href="attendance.html">Attendance Tracker</a></li>
+        <li><a href="schedule.html">Classroom Schedule</a></li>
+        <li><a href="activity-reports.html">Activity Reports</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>Join Us</h4>
+        <ul>
+        <li><a href="enroll.html">Enrollment Application</a></li>
+        <li><a href="jobs.html">Job Application</a></li>
+        <li><a href="policies.html">Daycare Policies</a></li>
+        <li><a href="tour.html">Take a Virtual Tour</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+<section class="page-hero">
+  <span class="kicker kicker-multi">About us</span>
+  <h1>Our story, from the <span class="hl hl-yellow">very first crayon</span></h1>
+  <p class="page-hero-sub">Every big adventure starts small. Ours started with one classroom, six kids, and a trunk full of picture books.</p>
+</section>
+
+  <section class="section">
+    <div class="about-grid" style="margin-bottom:44px">
+      <div class="about-text">
+        <p>Kaleidoscope Of Learning opened its doors in the fall of 2009 in a little yellow
+        house with a porch swing and more crayons than chairs. Our founder, Ms. Aurora Skye,
+        had one belief: children learn the most when they feel the most loved. She named the
+        school after her favorite childhood toy — a kaleidoscope — because it turns ordinary
+        little pieces into something wonderful. Just like kids do every day.</p>
+        <p>Sixteen years later, the little yellow house has grown into a bright, busy school
+        with four classrooms, a big shady playground, a garden the kids plant every spring,
+        and hundreds of families who have walked through our rainbow door. Some of our very
+        first preschoolers now come back as after-school helpers. That's the kind of place
+        this is.</p>
+        <p>Through every year and every change, one thing has never moved an inch: every child
+        who walks in is known, loved, and celebrated — by name, every day.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-star" aria-hidden="true">★</div>
+        <h3>Our mission</h3>
+        <p>To give every child a safe, joyful place to learn through play — and to send them
+        home each day a little braver, kinder, and more curious than they came.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <span class="kicker kicker-multi">Our history</span>
+      <h2>Sixteen years of <span class="hl hl-green">color</span></h2>
+    </div>
+    <ol class="timeline">
+      <li><span class="tl-badge b-yellow">🏠</span><div><h4>2009 — The little yellow house</h4><p>Ms. Aurora opens Kaleidoscope with one classroom, six preschoolers, and a porch swing.</p></div></li>
+      <li><span class="tl-badge b-orange">🌈</span><div><h4>2012 — The rainbow door</h4><p>Enrollment doubles. The famous rainbow front door is painted by the very first class.</p></div></li>
+      <li><span class="tl-badge b-red">🚌</span><div><h4>2015 — After School begins</h4><p>We welcome our first big kids with homework help, snacks, and the legendary LEGO corner.</p></div></li>
+      <li><span class="tl-badge b-magenta">🌳</span><div><h4>2018 — The big playground</h4><p>Families pitch in to build the shady playground, the garden beds, and the tricycle track.</p></div></li>
+      <li><span class="tl-badge b-purple">🎓</span><div><h4>2022 — 100th graduation</h4><p>Our 100th preschool graduate crosses the stage in a paper cap they decorated themselves.</p></div></li>
+      <li><span class="tl-badge b-green">🎉</span><div><h4>Today</h4><p>Four classrooms, nine teachers, one chef, and 48 of the brightest kids in Storybook Springs.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <span class="kicker kicker-multi">What we believe</span>
+      <h2>Our <span class="hl hl-purple">values</span></h2>
+    </div>
+    <div class="card-grid grid-4">
+      <div class="info-card c-yellow"><div class="card-emoji">🤗</div><h3>Love first</h3><p>Every lesson works better when a child feels safe and adored.</p></div>
+      <div class="info-card c-magenta"><div class="card-emoji">🎨</div><h3>Play is work</h3><p>Messy, joyful, imaginative play is how little brains grow big.</p></div>
+      <div class="info-card c-green"><div class="card-emoji">🌱</div><h3>Every pace</h3><p>Some kids bloom fast, some bloom slow. All of them bloom.</p></div>
+      <div class="info-card c-blue"><div class="card-emoji">👨‍👩‍👧</div><h3>Family team</h3><p>Parents are partners. We raise these kiddos together.</p></div>
+    </div>
+    <p style="text-align:center;margin-top:34px"><a class="btn btn-primary" href="teachers.html">Meet Our Teachers</a>
+    <a class="btn btn-outline" href="tour.html">Take the Virtual Tour</a></p>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo">
+  <p class="footer-tag">Preschool &amp; After School</p>
+  <div class="footer-links">
+    <a href="enroll.html">Enroll</a><a href="tuition.html">Tuition</a><a href="calendar.html">Calendar</a>
+    <a href="lunch-menu.html">Lunch Menu</a><a href="announcements.html">Announcements</a>
+    <a href="parent-portal.html">Parent Portal</a><a href="staff-portal.html">Staff Portal</a>
+    <a href="jobs.html">Jobs</a><a href="policies.html">Policies</a><a href="contact.html">Contact</a>
+  </div>
+  <p class="footer-contact">123 Rainbow Lane, Storybook Springs · (555) 012-KIDS · hello@kaleidoscopeoflearning.example<br>
+  Open Monday–Friday, 7:00 AM – 6:00 PM</p>
+  <p class="footer-copy">© 2026 Kaleidoscope Of Learning. Made with 💛 and every color of the rainbow.<br>
+  <span class="demo-note">A pretend daycare website — every name, date, and detail here is make-believe. 🎈</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

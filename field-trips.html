@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Field Trip Information | Kaleidoscope Of Learning</title>
+<meta name="description" content="Upcoming Kaleidoscope Of Learning field trips, permission slips, and what to pack.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="shapes" aria-hidden="true">
+  <span class="shape star s1"></span><span class="shape dot s2"></span>
+  <span class="shape star s3"></span><span class="shape dot s4"></span>
+  <span class="shape star s5"></span><span class="shape dot s6"></span>
+  <span class="shape star s7"></span>
+</div>
+<div class="weather-bar" id="weatherBar" role="status">
+  <span>❄️ <strong>Weather watch:</strong> Flurries possible tonight, but we're open regular hours tomorrow.
+  Any weather closing posts here and in <a href="announcements.html">announcements</a> by 6:00 AM.</span>
+  <button class="wb-close" id="wbClose" aria-label="Dismiss weather alert">×</button>
+</div>
+<header class="site-header" id="top">
+  <a class="brand" href="index.html">
+    <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="brand-logo">
+    <span class="brand-name">Kaleidoscope<br><em>of Learning</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="classrooms.html">Classrooms</a>
+    <a href="calendar.html" class=active>Calendar</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="parent-portal.html">Parents</a>
+    <a href="staff-portal.html">Staff</a>
+    <a href="contact.html">Contact</a>
+    <a href="enroll.html" class="nav-cta">Enroll</a>
+  </nav>
+  <div class="hdr-btns">
+    <button class="allmenu-btn" id="bigMenuBtn" aria-label="Open full site menu">☰ Menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="big-menu" id="bigMenu" aria-hidden="true">
+  <div class="big-menu-card">
+    <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+    <div class="bm-head">
+      <img src="assets/logo.png" alt="" class="bm-logo">
+      <p>Every page, one happy menu 🌈</p>
+    </div>
+    <div class="big-menu-grid">
+      <div class="bm-group">
+        <h4>Discover</h4>
+        <ul>
+        <li><a href="index.html">Home & Welcome</a></li>
+        <li><a href="about.html">About Us & Our History</a></li>
+        <li><a href="classrooms.html">Classroom Pages</a></li>
+        <li><a href="teachers.html">Teacher Profiles</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="tour.html">Virtual Daycare Tour</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Parents</h4>
+        <ul>
+        <li><a href="parent-portal.html">Parent Login Portal</a></li>
+        <li><a href="announcements.html">Parent Announcements</a></li>
+        <li><a href="calendar.html">Calendar of Events</a></li>
+        <li><a href="lunch-menu.html">Weekly Lunch Menu</a></li>
+        <li><a href="schedule.html">Daily Classroom Schedule</a></li>
+        <li><a href="tuition.html">Tuition & Payments</a></li>
+        <li><a href="birthdays.html">Birthday Calendar</a></li>
+        <li><a href="field-trips.html">Field Trip Information</a></li>
+        <li><a href="graduation.html">Graduation Ceremony</a></li>
+        <li><a href="newsletters.html">Weekly Newsletters</a></li>
+        <li><a href="report-cards.html">Student Report Cards</a></li>
+        <li><a href="activity-reports.html">Daily Activity Reports</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Staff</h4>
+        <ul>
+        <li><a href="staff-portal.html">Staff Login Portal</a></li>
+        <li><a href="dashboard.html">Director Dashboard</a></li>
+        <li><a href="attendance.html">Attendance Tracker</a></li>
+        <li><a href="schedule.html">Classroom Schedule</a></li>
+        <li><a href="activity-reports.html">Activity Reports</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>Join Us</h4>
+        <ul>
+        <li><a href="enroll.html">Enrollment Application</a></li>
+        <li><a href="jobs.html">Job Application</a></li>
+        <li><a href="policies.html">Daycare Policies</a></li>
+        <li><a href="tour.html">Take a Virtual Tour</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+<section class="page-hero">
+  <span class="kicker kicker-multi">Field trips</span>
+  <h1>Adventures <span class="hl hl-green">beyond the playground</span></h1>
+  <p class="page-hero-sub">Matching safety vests, a very excited bus driver, and memories that last all year.</p>
+</section>
+
+  <section class="section" style="max-width:960px">
+    <div class="section-head"><span class="kicker kicker-multi">Next up</span></div>
+    <div class="info-card c-blue" style="margin-bottom:26px;border-top-width:8px">
+      <h3 style="font-size:1.5rem">🚌 Storybook Springs Children's Museum</h3>
+      <p><strong>Friday, January 22, 2027</strong> · 9:00 AM – 1:30 PM · Rainbow &amp; Sunshine Rooms</p>
+      <p style="margin-top:8px">Water room, glow cave, and the giant climbing web! We ride the big bus,
+      eat lunch at the museum, and nap hard afterward.</p>
+      <ul style="margin:12px 0;color:var(--ink-soft);list-style:none">
+        <li>✅ <strong>Permission slip due Jan 15</strong> — sign in the <a href="parent-portal.html">parent portal</a> or on paper</li>
+        <li>🎒 Pack: labeled water bottle, socks for the climbing web</li>
+        <li>🥪 Lunch: provided by Chef Peachy (sack lunch day!)</li>
+        <li>🦺 We provide: safety vests, name tags, head-counting grown-ups</li>
+        <li>🙋 Chaperones: 2 spots left — email the front desk!</li>
+      </ul>
+    </div>
+    <div class="card-grid grid-2" style="margin-bottom:26px">
+      <div class="info-card c-green"><h3>🐠 Coming in February</h3>
+        <p><strong>The Little Aquarium — Friday, Feb 12</strong><br>Little Stars &amp; Rainbow Room.
+        Touch tanks, penguin parade, and the tunnel of fish. Slips go out in January.</p></div>
+      <div class="info-card c-orange"><h3>🌸 Coming in spring</h3>
+        <p><strong>Butterfly Garden &amp; Farm Day — April</strong><br>All four classrooms.
+        Baby goats. Enough said. Details after winter break.</p></div>
+    </div>
+    <div class="section-head"><span class="kicker kicker-multi">How trips work</span></div>
+    <div class="card-grid grid-3">
+      <div class="info-card c-yellow"><div class="card-emoji">🦺</div><h3>Safety first</h3><p>Every kid wears a numbered vest, every adult carries a roster, and Mr. Wally counts heads approximately 400 times.</p></div>
+      <div class="info-card c-purple"><div class="card-emoji">✍️</div><h3>Permission slips</h3><p>No slip, no trip — but signing is easy in the parent portal. Late slip? Call us, we're kind.</p></div>
+      <div class="info-card c-red"><div class="card-emoji">💸</div><h3>Trip costs</h3><p>Museum trips run about $10 per child (pretend pricing!). Scholarships always quietly available.</p></div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo">
+  <p class="footer-tag">Preschool &amp; After School</p>
+  <div class="footer-links">
+    <a href="enroll.html">Enroll</a><a href="tuition.html">Tuition</a><a href="calendar.html">Calendar</a>
+    <a href="lunch-menu.html">Lunch Menu</a><a href="announcements.html">Announcements</a>
+    <a href="parent-portal.html">Parent Portal</a><a href="staff-portal.html">Staff Portal</a>
+    <a href="jobs.html">Jobs</a><a href="policies.html">Policies</a><a href="contact.html">Contact</a>
+  </div>
+  <p class="footer-contact">123 Rainbow Lane, Storybook Springs · (555) 012-KIDS · hello@kaleidoscopeoflearning.example<br>
+  Open Monday–Friday, 7:00 AM – 6:00 PM</p>
+  <p class="footer-copy">© 2026 Kaleidoscope Of Learning. Made with 💛 and every color of the rainbow.<br>
+  <span class="demo-note">A pretend daycare website — every name, date, and detail here is make-believe. 🎈</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

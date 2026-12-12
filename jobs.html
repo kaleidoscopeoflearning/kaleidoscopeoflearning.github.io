@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Application | Kaleidoscope Of Learning</title>
+<meta name="description" content="Work at Kaleidoscope Of Learning — open positions and the pretend job application.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="shapes" aria-hidden="true">
+  <span class="shape star s1"></span><span class="shape dot s2"></span>
+  <span class="shape star s3"></span><span class="shape dot s4"></span>
+  <span class="shape star s5"></span><span class="shape dot s6"></span>
+  <span class="shape star s7"></span>
+</div>
+<div class="weather-bar" id="weatherBar" role="status">
+  <span>❄️ <strong>Weather watch:</strong> Flurries possible tonight, but we're open regular hours tomorrow.
+  Any weather closing posts here and in <a href="announcements.html">announcements</a> by 6:00 AM.</span>
+  <button class="wb-close" id="wbClose" aria-label="Dismiss weather alert">×</button>
+</div>
+<header class="site-header" id="top">
+  <a class="brand" href="index.html">
+    <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="brand-logo">
+    <span class="brand-name">Kaleidoscope<br><em>of Learning</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="classrooms.html">Classrooms</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="parent-portal.html">Parents</a>
+    <a href="staff-portal.html">Staff</a>
+    <a href="contact.html" class=active>Contact</a>
+    <a href="enroll.html" class="nav-cta">Enroll</a>
+  </nav>
+  <div class="hdr-btns">
+    <button class="allmenu-btn" id="bigMenuBtn" aria-label="Open full site menu">☰ Menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="big-menu" id="bigMenu" aria-hidden="true">
+  <div class="big-menu-card">
+    <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+    <div class="bm-head">
+      <img src="assets/logo.png" alt="" class="bm-logo">
+      <p>Every page, one happy menu 🌈</p>
+    </div>
+    <div class="big-menu-grid">
+      <div class="bm-group">
+        <h4>Discover</h4>
+        <ul>
+        <li><a href="index.html">Home & Welcome</a></li>
+        <li><a href="about.html">About Us & Our History</a></li>
+        <li><a href="classrooms.html">Classroom Pages</a></li>
+        <li><a href="teachers.html">Teacher Profiles</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="tour.html">Virtual Daycare Tour</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Parents</h4>
+        <ul>
+        <li><a href="parent-portal.html">Parent Login Portal</a></li>
+        <li><a href="announcements.html">Parent Announcements</a></li>
+        <li><a href="calendar.html">Calendar of Events</a></li>
+        <li><a href="lunch-menu.html">Weekly Lunch Menu</a></li>
+        <li><a href="schedule.html">Daily Classroom Schedule</a></li>
+        <li><a href="tuition.html">Tuition & Payments</a></li>
+        <li><a href="birthdays.html">Birthday Calendar</a></li>
+        <li><a href="field-trips.html">Field Trip Information</a></li>
+        <li><a href="graduation.html">Graduation Ceremony</a></li>
+        <li><a href="newsletters.html">Weekly Newsletters</a></li>
+        <li><a href="report-cards.html">Student Report Cards</a></li>
+        <li><a href="activity-reports.html">Daily Activity Reports</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Staff</h4>
+        <ul>
+        <li><a href="staff-portal.html">Staff Login Portal</a></li>
+        <li><a href="dashboard.html">Director Dashboard</a></li>
+        <li><a href="attendance.html">Attendance Tracker</a></li>
+        <li><a href="schedule.html">Classroom Schedule</a></li>
+        <li><a href="activity-reports.html">Activity Reports</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>Join Us</h4>
+        <ul>
+        <li><a href="enroll.html">Enrollment Application</a></li>
+        <li><a href="jobs.html">Job Application</a></li>
+        <li><a href="policies.html">Daycare Policies</a></li>
+        <li><a href="tour.html">Take a Virtual Tour</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+<section class="page-hero">
+  <span class="kicker kicker-multi">Join our team</span>
+  <h1>Work somewhere that <span class="hl hl-magenta">smells like crayons</span></h1>
+  <p class="page-hero-sub">We're (pretend) hiring! If you love kids, glitter, and the occasional knock-knock joke, read on.</p>
+</section>
+
+  <section class="section" style="max-width:960px">
+    <div class="card-grid grid-3" style="margin-bottom:32px">
+      <div class="info-card c-yellow"><span class="chip chip-green">Now hiring</span>
+        <h3>🍎 Lead Preschool Teacher</h3>
+        <p>Full-time · Rainbow Room<br>Lead circle time, plan joyful lessons, love 14 four-year-olds
+        like your own. CDA or 2+ years of experience preferred.</p></div>
+      <div class="info-card c-blue"><span class="chip chip-green">Now hiring</span>
+        <h3>🚀 After School Counselor</h3>
+        <p>Part-time, 2:30–6 PM · Explorers<br>Homework help, club-leading, and refereeing the
+        world's friendliest chess matches. Great for college students.</p></div>
+      <div class="info-card c-orange"><span class="chip chip-yellow">Always looking</span>
+        <h3>🍳 Kitchen Helper</h3>
+        <p>Part-time mornings · with Chef Peachy<br>Help feed 48 happy critics. Must believe
+        that cutting sandwiches into stars makes them taste better. (It does.)</p></div>
+    </div>
+    <div class="info-card c-purple" style="border-top-width:8px;max-width:760px;margin:0 auto">
+      <p style="text-align:center;margin-bottom:20px"><span class="demo-tag">Demo form</span></p>
+      <h3 style="font-size:1.5rem;text-align:center;margin-bottom:16px">📝 Job application</h3>
+      <form class="demo-form" data-success="jobSuccess">
+        <div class="form-row">
+          <div class="field"><label for="jname">Full name</label>
+            <input id="jname" type="text" required></div>
+          <div class="field"><label for="jemail">Email</label>
+            <input id="jemail" type="email" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="jrole">Position</label>
+            <select id="jrole" required>
+              <option value="">Choose one…</option>
+              <option>Lead Preschool Teacher</option>
+              <option>After School Counselor</option>
+              <option>Kitchen Helper</option>
+            </select></div>
+          <div class="field"><label for="jexp">Years working with kids</label>
+            <select id="jexp" required>
+              <option value="">Choose one…</option>
+              <option>0–1 (everyone starts somewhere!)</option>
+              <option>2–4</option>
+              <option>5+</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="jwhy">Why do you love working with kids?</label>
+          <textarea id="jwhy" placeholder="Tell us your story…" required></textarea></div>
+        <p class="form-note">All staff pass background checks and CPR certification before day one.</p>
+        <button class="btn btn-primary" type="submit">Apply 🌈</button>
+      </form>
+      <div class="form-success" id="jobSuccess">
+        <div class="big">🌈</div>
+        <h3>Application sent!</h3>
+        <p>In the real world, Ms. Aurora reads every application and calls within a week.
+        This one went to the land of pretend. Thanks for dreaming with us!</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo">
+  <p class="footer-tag">Preschool &amp; After School</p>
+  <div class="footer-links">
+    <a href="enroll.html">Enroll</a><a href="tuition.html">Tuition</a><a href="calendar.html">Calendar</a>
+    <a href="lunch-menu.html">Lunch Menu</a><a href="announcements.html">Announcements</a>
+    <a href="parent-portal.html">Parent Portal</a><a href="staff-portal.html">Staff Portal</a>
+    <a href="jobs.html">Jobs</a><a href="policies.html">Policies</a><a href="contact.html">Contact</a>
+  </div>
+  <p class="footer-contact">123 Rainbow Lane, Storybook Springs · (555) 012-KIDS · hello@kaleidoscopeoflearning.example<br>
+  Open Monday–Friday, 7:00 AM – 6:00 PM</p>
+  <p class="footer-copy">© 2026 Kaleidoscope Of Learning. Made with 💛 and every color of the rainbow.<br>
+  <span class="demo-note">A pretend daycare website — every name, date, and detail here is make-believe. 🎈</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

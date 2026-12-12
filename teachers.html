@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teacher Profiles | Kaleidoscope Of Learning</title>
+<meta name="description" content="Meet the teachers of Kaleidoscope Of Learning — the playful, patient grown-ups behind the magic.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="shapes" aria-hidden="true">
+  <span class="shape star s1"></span><span class="shape dot s2"></span>
+  <span class="shape star s3"></span><span class="shape dot s4"></span>
+  <span class="shape star s5"></span><span class="shape dot s6"></span>
+  <span class="shape star s7"></span>
+</div>
+<div class="weather-bar" id="weatherBar" role="status">
+  <span>❄️ <strong>Weather watch:</strong> Flurries possible tonight, but we're open regular hours tomorrow.
+  Any weather closing posts here and in <a href="announcements.html">announcements</a> by 6:00 AM.</span>
+  <button class="wb-close" id="wbClose" aria-label="Dismiss weather alert">×</button>
+</div>
+<header class="site-header" id="top">
+  <a class="brand" href="index.html">
+    <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="brand-logo">
+    <span class="brand-name">Kaleidoscope<br><em>of Learning</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="classrooms.html" class=active>Classrooms</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="parent-portal.html">Parents</a>
+    <a href="staff-portal.html">Staff</a>
+    <a href="contact.html">Contact</a>
+    <a href="enroll.html" class="nav-cta">Enroll</a>
+  </nav>
+  <div class="hdr-btns">
+    <button class="allmenu-btn" id="bigMenuBtn" aria-label="Open full site menu">☰ Menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="big-menu" id="bigMenu" aria-hidden="true">
+  <div class="big-menu-card">
+    <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+    <div class="bm-head">
+      <img src="assets/logo.png" alt="" class="bm-logo">
+      <p>Every page, one happy menu 🌈</p>
+    </div>
+    <div class="big-menu-grid">
+      <div class="bm-group">
+        <h4>Discover</h4>
+        <ul>
+        <li><a href="index.html">Home & Welcome</a></li>
+        <li><a href="about.html">About Us & Our History</a></li>
+        <li><a href="classrooms.html">Classroom Pages</a></li>
+        <li><a href="teachers.html">Teacher Profiles</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="tour.html">Virtual Daycare Tour</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Parents</h4>
+        <ul>
+        <li><a href="parent-portal.html">Parent Login Portal</a></li>
+        <li><a href="announcements.html">Parent Announcements</a></li>
+        <li><a href="calendar.html">Calendar of Events</a></li>
+        <li><a href="lunch-menu.html">Weekly Lunch Menu</a></li>
+        <li><a href="schedule.html">Daily Classroom Schedule</a></li>
+        <li><a href="tuition.html">Tuition & Payments</a></li>
+        <li><a href="birthdays.html">Birthday Calendar</a></li>
+        <li><a href="field-trips.html">Field Trip Information</a></li>
+        <li><a href="graduation.html">Graduation Ceremony</a></li>
+        <li><a href="newsletters.html">Weekly Newsletters</a></li>
+        <li><a href="report-cards.html">Student Report Cards</a></li>
+        <li><a href="activity-reports.html">Daily Activity Reports</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Staff</h4>
+        <ul>
+        <li><a href="staff-portal.html">Staff Login Portal</a></li>
+        <li><a href="dashboard.html">Director Dashboard</a></li>
+        <li><a href="attendance.html">Attendance Tracker</a></li>
+        <li><a href="schedule.html">Classroom Schedule</a></li>
+        <li><a href="activity-reports.html">Activity Reports</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>Join Us</h4>
+        <ul>
+        <li><a href="enroll.html">Enrollment Application</a></li>
+        <li><a href="jobs.html">Job Application</a></li>
+        <li><a href="policies.html">Daycare Policies</a></li>
+        <li><a href="tour.html">Take a Virtual Tour</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+<section class="page-hero">
+  <span class="kicker kicker-multi">Teacher profiles</span>
+  <h1>Meet the <span class="hl hl-purple">grown-ups</span></h1>
+  <p class="page-hero-sub">Background-checked, CPR-certified, and professionally silly. These are our people.</p>
+</section>
+
+  <section class="section" style="max-width:1060px">
+    <div class="card-grid grid-3">
+      <div class="info-card c-red teacher-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#ffe082,#ffca28)">🦊</div>
+        <h3>Ms. Aurora Skye</h3><p class="teacher-role">Director &amp; Founder</p>
+        <p class="teacher-bio">Opened Kaleidoscope in 2009 with six kids and a trunk of picture books.
+        Still reads every graduation speech through happy tears.</p>
+        <p class="teacher-fav">💛 Favorite: porch-swing story time</p>
+      </div>
+      <div class="info-card c-yellow teacher-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#f8bbd0,#f48fb1)">🌸</div>
+        <h3>Ms. Ruby Rainbow</h3><p class="teacher-role">Little Stars Lead (Age 3)</p>
+        <p class="teacher-bio">Has never lost a game of hide-and-seek. Believes every tantrum is a
+        feeling asking for a hug and a snack.</p>
+        <p class="teacher-fav">💛 Favorite: sensory bin Fridays</p>
+      </div>
+      <div class="info-card c-orange teacher-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#ffe0b2,#ffb74d)">🌞</div>
+        <h3>Mr. Sunny Day</h3><p class="teacher-role">Little Stars Assistant</p>
+        <p class="teacher-bio">Part teacher, part human jungle gym. Writes a new silly song about
+        hand-washing every single month.</p>
+        <p class="teacher-fav">💛 Favorite: dance-party transitions</p>
+      </div>
+      <div class="info-card c-magenta teacher-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#e1bee7,#ce93d8)">🦋</div>
+        <h3>Ms. Violet Bloom</h3><p class="teacher-role">Rainbow Room Lead (Age 4)</p>
+        <p class="teacher-bio">Can identify every dinosaur and every child's lost sock.
+        Her alphabet puppet shows are standing-room only.</p>
+        <p class="teacher-fav">💛 Favorite: letter-of-the-week parades</p>
+      </div>
+      <div class="info-card c-blue teacher-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#bbdefb,#90caf9)">🐦</div>
+        <h3>Ms. Marigold Wren</h3><p class="teacher-role">Sunshine Room Lead (Pre-K)</p>
+        <p class="teacher-bio">Former kindergarten teacher who sends kids to "big school" reading
+        and ready. Chief architect of the cardboard city.</p>
+        <p class="teacher-fav">💛 Favorite: science experiment gasps</p>
+      </div>
+      <div class="info-card c-green teacher-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#c8e6c9,#a5d6a7)">🦉</div>
+        <h3>Mr. River Stone</h3><p class="teacher-role">Explorers Lead (After School)</p>
+        <p class="teacher-bio">Builder of the legendary cardboard rocket ship. Homework whisperer.
+        Undefeated at chess (the kids are gaining on him).</p>
+        <p class="teacher-fav">💛 Favorite: Friday STEM challenges</p>
+      </div>
+      <div class="info-card c-purple teacher-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#d1c4e9,#b39ddb)">🌙</div>
+        <h3>Ms. Luna Park</h3><p class="teacher-role">Explorers Assistant</p>
+        <p class="teacher-bio">Art-club legend. Turns cardboard boxes, egg cartons, and bottle
+        caps into museum-worthy masterpieces.</p>
+        <p class="teacher-fav">💛 Favorite: recycled-art week</p>
+      </div>
+      <div class="info-card c-orange teacher-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#ffccbc,#ffab91)">🍑</div>
+        <h3>Chef Peachy</h3><p class="teacher-role">Kitchen &amp; Garden</p>
+        <p class="teacher-bio">Feeds 48 kids a day and remembers who likes crusts off.
+        The tomato plants in the garden are her other children.</p>
+        <p class="teacher-fav">💛 Favorite: Taco Tuesday, obviously</p>
+      </div>
+      <div class="info-card c-blue teacher-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#b2ebf2,#80deea)">🐢</div>
+        <h3>Mr. Wally Brooks</h3><p class="teacher-role">Floater &amp; Bus Driver</p>
+        <p class="teacher-bio">Drives the field trip bus, fixes every wobbly tricycle, and knows
+        exactly 100 knock-knock jokes.</p>
+        <p class="teacher-fav">💛 Favorite: field trip sing-alongs</p>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:30px"><a class="btn btn-primary" href="jobs.html">Want to join the team? See Jobs</a></p>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo">
+  <p class="footer-tag">Preschool &amp; After School</p>
+  <div class="footer-links">
+    <a href="enroll.html">Enroll</a><a href="tuition.html">Tuition</a><a href="calendar.html">Calendar</a>
+    <a href="lunch-menu.html">Lunch Menu</a><a href="announcements.html">Announcements</a>
+    <a href="parent-portal.html">Parent Portal</a><a href="staff-portal.html">Staff Portal</a>
+    <a href="jobs.html">Jobs</a><a href="policies.html">Policies</a><a href="contact.html">Contact</a>
+  </div>
+  <p class="footer-contact">123 Rainbow Lane, Storybook Springs · (555) 012-KIDS · hello@kaleidoscopeoflearning.example<br>
+  Open Monday–Friday, 7:00 AM – 6:00 PM</p>
+  <p class="footer-copy">© 2026 Kaleidoscope Of Learning. Made with 💛 and every color of the rainbow.<br>
+  <span class="demo-note">A pretend daycare website — every name, date, and detail here is make-believe. 🎈</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

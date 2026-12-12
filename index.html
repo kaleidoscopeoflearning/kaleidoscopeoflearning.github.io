@@ -3,44 +3,110 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kaleidoscope Of Learning | Preschool &amp; After School</title>
+<title>Kaleidoscope Of Learning | Preschool & After School | Kaleidoscope Of Learning</title>
 <meta name="description" content="Kaleidoscope Of Learning — Preschool & After School. A bright, playful place where every child shines.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-
-<!-- floating shapes background -->
 <div class="shapes" aria-hidden="true">
-  <span class="shape star s1"></span>
-  <span class="shape dot s2"></span>
-  <span class="shape star s3"></span>
-  <span class="shape dot s4"></span>
-  <span class="shape star s5"></span>
-  <span class="shape dot s6"></span>
+  <span class="shape star s1"></span><span class="shape dot s2"></span>
+  <span class="shape star s3"></span><span class="shape dot s4"></span>
+  <span class="shape star s5"></span><span class="shape dot s6"></span>
   <span class="shape star s7"></span>
 </div>
-
+<div class="weather-bar" id="weatherBar" role="status">
+  <span>❄️ <strong>Weather watch:</strong> Flurries possible tonight, but we're open regular hours tomorrow.
+  Any weather closing posts here and in <a href="announcements.html">announcements</a> by 6:00 AM.</span>
+  <button class="wb-close" id="wbClose" aria-label="Dismiss weather alert">×</button>
+</div>
 <header class="site-header" id="top">
-  <a class="brand" href="#top">
+  <a class="brand" href="index.html">
     <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="brand-logo">
     <span class="brand-name">Kaleidoscope<br><em>of Learning</em></span>
   </a>
-  <nav class="nav" id="nav">
-    <a href="#about">About</a>
-    <a href="#programs">Programs</a>
-    <a href="#day">A Day Here</a>
-    <a href="#why">Why Us</a>
-    <a href="#enroll" class="nav-cta">Enroll</a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html" class=active>Home</a>
+    <a href="about.html">About</a>
+    <a href="classrooms.html">Classrooms</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="parent-portal.html">Parents</a>
+    <a href="staff-portal.html">Staff</a>
+    <a href="contact.html">Contact</a>
+    <a href="enroll.html" class="nav-cta">Enroll</a>
   </nav>
-  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
+  <div class="hdr-btns">
+    <button class="allmenu-btn" id="bigMenuBtn" aria-label="Open full site menu">☰ Menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </header>
 
+<div class="big-menu" id="bigMenu" aria-hidden="true">
+  <div class="big-menu-card">
+    <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+    <div class="bm-head">
+      <img src="assets/logo.png" alt="" class="bm-logo">
+      <p>Every page, one happy menu 🌈</p>
+    </div>
+    <div class="big-menu-grid">
+      <div class="bm-group">
+        <h4>Discover</h4>
+        <ul>
+        <li><a href="index.html">Home & Welcome</a></li>
+        <li><a href="about.html">About Us & Our History</a></li>
+        <li><a href="classrooms.html">Classroom Pages</a></li>
+        <li><a href="teachers.html">Teacher Profiles</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="tour.html">Virtual Daycare Tour</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Parents</h4>
+        <ul>
+        <li><a href="parent-portal.html">Parent Login Portal</a></li>
+        <li><a href="announcements.html">Parent Announcements</a></li>
+        <li><a href="calendar.html">Calendar of Events</a></li>
+        <li><a href="lunch-menu.html">Weekly Lunch Menu</a></li>
+        <li><a href="schedule.html">Daily Classroom Schedule</a></li>
+        <li><a href="tuition.html">Tuition & Payments</a></li>
+        <li><a href="birthdays.html">Birthday Calendar</a></li>
+        <li><a href="field-trips.html">Field Trip Information</a></li>
+        <li><a href="graduation.html">Graduation Ceremony</a></li>
+        <li><a href="newsletters.html">Weekly Newsletters</a></li>
+        <li><a href="report-cards.html">Student Report Cards</a></li>
+        <li><a href="activity-reports.html">Daily Activity Reports</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Staff</h4>
+        <ul>
+        <li><a href="staff-portal.html">Staff Login Portal</a></li>
+        <li><a href="dashboard.html">Director Dashboard</a></li>
+        <li><a href="attendance.html">Attendance Tracker</a></li>
+        <li><a href="schedule.html">Classroom Schedule</a></li>
+        <li><a href="activity-reports.html">Activity Reports</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>Join Us</h4>
+        <ul>
+        <li><a href="enroll.html">Enrollment Application</a></li>
+        <li><a href="jobs.html">Job Application</a></li>
+        <li><a href="policies.html">Daycare Policies</a></li>
+        <li><a href="tour.html">Take a Virtual Tour</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
 <main>
 
   <!-- HERO -->
@@ -56,8 +122,8 @@
       <p class="hero-sub">Preschool &amp; After School care filled with color, play, and discovery.
       Turn the kaleidoscope — every day brings something new.</p>
       <div class="hero-actions">
-        <a href="#programs" class="btn btn-primary">Explore Programs</a>
-        <a href="#enroll" class="btn btn-outline">Book a Tour</a>
+        <a href="tour.html" class="btn btn-primary">Take the Virtual Tour</a>
+        <a href="enroll.html" class="btn btn-outline">Enroll Now</a>
       </div>
       <ul class="hero-chips">
         <li>Play-based learning</li>
@@ -69,27 +135,60 @@
     <div class="hero-wave" aria-hidden="true"></div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="section about" id="about">
+  <!-- WELCOME MESSAGE -->
+  <section class="section" id="welcome">
     <div class="section-head">
-      <span class="kicker kicker-multi">About us</span>
-      <h2>A kaleidoscope of <span class="hl hl-yellow">learning</span></h2>
+      <span class="kicker kicker-multi">Welcome!</span>
+      <h2>A big, warm <span class="hl hl-yellow">hello</span> from our family to yours</h2>
     </div>
     <div class="about-grid">
       <div class="about-text">
-        <p>Look through a kaleidoscope and ordinary bits of color turn into something amazing.
-        That's how we see children. Every day we mix play, curiosity, friendship, and gentle
-        guidance, and watch something beautiful take shape.</p>
-        <p>Kaleidoscope Of Learning is a preschool and after school program built around one
-        simple idea: kids learn best when they love where they are. Our days are bright,
-        our classrooms are joyful, and every child gets seen, cheered on, and celebrated.</p>
+        <p>Welcome to Kaleidoscope Of Learning! Whether this is your very first visit or your
+        five-hundredth pickup, we are so glad you're here. Our little school is a place where
+        shoes get muddy, paintings get glittery, and every single child is somebody's
+        favorite part of the day.</p>
+        <p>Take a look around — peek into our classrooms, meet our teachers, see what's for
+        lunch this week, and check the calendar for all the fun we have planned. If you have
+        questions, our door (and our inbox) is always open.</p>
+        <p>From all of us here: welcome to the family. 🌈</p>
+        <p style="margin-top:14px"><strong>Warmly,</strong><br>Ms. Aurora Skye<br>
+        <span style="color:var(--ink-soft)">Director, Kaleidoscope Of Learning</span></p>
       </div>
       <div class="about-card">
         <div class="about-star" aria-hidden="true">★</div>
-        <h3>Our promise</h3>
-        <p>A safe, happy place where your child is known by name, encouraged to explore,
-        and sent home with stories to tell.</p>
+        <h3>Today at Kaleidoscope</h3>
+        <p>Friday, December 11 — Pajama Day! 🎉 Come cozy, bring your favorite stuffed
+        friend, and don't miss hot cocoa at 3:30.</p>
+        <a class="card-link" href="calendar.html" style="color:#fff">See the events calendar →</a>
       </div>
+    </div>
+  </section>
+
+  <!-- QUICK LINKS -->
+  <section class="section" id="explore">
+    <div class="section-head">
+      <span class="kicker kicker-multi">Explore</span>
+      <h2>Everything, all in <span class="hl hl-blue">one place</span></h2>
+    </div>
+    <div class="card-grid grid-3">
+      <a class="info-card c-magenta" href="announcements.html" style="text-decoration:none;color:inherit">
+        <div class="card-emoji">📣</div><h3>Announcements</h3>
+        <p>Pajama Day recap, picture day sign-ups, and this week's news.</p></a>
+      <a class="info-card c-green" href="lunch-menu.html" style="text-decoration:none;color:inherit">
+        <div class="card-emoji">🍎</div><h3>Lunch Menu</h3>
+        <p>See what Chef Peachy is cooking up this week.</p></a>
+      <a class="info-card c-blue" href="parent-portal.html" style="text-decoration:none;color:inherit">
+        <div class="card-emoji">🔑</div><h3>Parent Portal</h3>
+        <p>Report cards, activity reports, attendance, and notifications.</p></a>
+      <a class="info-card c-yellow" href="birthdays.html" style="text-decoration:none;color:inherit">
+        <div class="card-emoji">🎂</div><h3>Birthdays</h3>
+        <p>Six birthdays this month — check the birthday calendar!</p></a>
+      <a class="info-card c-purple" href="newsletters.html" style="text-decoration:none;color:inherit">
+        <div class="card-emoji">📰</div><h3>Newsletters</h3>
+        <p>The Kaleidoscope Weekly, fresh every Friday.</p></a>
+      <a class="info-card c-red" href="field-trips.html" style="text-decoration:none;color:inherit">
+        <div class="card-emoji">🚌</div><h3>Field Trips</h3>
+        <p>Children's Museum in January — permission slips due soon!</p></a>
     </div>
   </section>
 
@@ -111,6 +210,7 @@
           <li>Kind words, sharing, and friendship skills</li>
           <li>Rest time to recharge little batteries</li>
         </ul>
+        <a class="card-link" href="classrooms.html">Meet the classrooms →</a>
       </article>
       <article class="program-card pc-afterschool">
         <div class="program-emoji" aria-hidden="true">🚀</div>
@@ -123,6 +223,7 @@
           <li>Friends, laughter, and room to be a kid</li>
           <li>A calm, safe place until pickup</li>
         </ul>
+        <a class="card-link" href="schedule.html">See a full day's schedule →</a>
       </article>
     </div>
   </section>
@@ -160,7 +261,7 @@
     </div>
   </section>
 
-  <!-- ENROLL -->
+  <!-- ENROLL CTA -->
   <section class="section enroll" id="enroll">
     <div class="enroll-card">
       <h2>Come see the <span class="hl hl-red">magic</span></h2>
@@ -170,16 +271,24 @@
         <li><span class="step-num">2</span><div><h4>Book a tour</h4><p>Come look around, meet the teachers, and peek at a day in color.</p></div></li>
         <li><span class="step-num">3</span><div><h4>Join the family</h4><p>Pick your start date — we can't wait to meet you.</p></div></li>
       </ol>
-      <a href="#top" class="btn btn-primary btn-big">Ask About a Tour</a>
+      <a href="enroll.html" class="btn btn-primary btn-big">Start the Enrollment Application</a>
     </div>
   </section>
 
 </main>
-
 <footer class="site-footer">
   <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo">
   <p class="footer-tag">Preschool &amp; After School</p>
-  <p class="footer-copy">© 2026 Kaleidoscope Of Learning. Made with 💛 and every color of the rainbow.</p>
+  <div class="footer-links">
+    <a href="enroll.html">Enroll</a><a href="tuition.html">Tuition</a><a href="calendar.html">Calendar</a>
+    <a href="lunch-menu.html">Lunch Menu</a><a href="announcements.html">Announcements</a>
+    <a href="parent-portal.html">Parent Portal</a><a href="staff-portal.html">Staff Portal</a>
+    <a href="jobs.html">Jobs</a><a href="policies.html">Policies</a><a href="contact.html">Contact</a>
+  </div>
+  <p class="footer-contact">123 Rainbow Lane, Storybook Springs · (555) 012-KIDS · hello@kaleidoscopeoflearning.example<br>
+  Open Monday–Friday, 7:00 AM – 6:00 PM</p>
+  <p class="footer-copy">© 2026 Kaleidoscope Of Learning. Made with 💛 and every color of the rainbow.<br>
+  <span class="demo-note">A pretend daycare website — every name, date, and detail here is make-believe. 🎈</span></p>
 </footer>
 
 <script src="script.js"></script>
