@@ -390,3 +390,12 @@
 .footer-links a:hover { color: var(--sun); }
 .footer-contact { color: #9fc3dd; font-size: 0.92rem; margin-bottom: 10px; }
 .demo-note { color: #7d9db3; font-size: 0.82rem; }
+
+/* ---------- hiring poster ---------- */
+.poster-wrap { display: block; max-width: 440px; margin: 0 auto; }
+.poster-img {
+  display: block; width: 100%; height: auto; border-radius: var(--radius);
+  box-shadow: var(--shadow); border: 4px solid #fff;
+  transition: transform .18s ease;
+}
+.poster-wrap:hover .poster-img { transform: scale(1.02) rotate(-0.4deg); }
