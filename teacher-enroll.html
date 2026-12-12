@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enrolling Teachers | Kaleidoscope Of Learning</title>
+<meta name="description" content="Apply to teach online at Kaleidoscope Of Learning — the pretend teacher enrollment application with status tracking.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="shapes" aria-hidden="true">
+  <span class="shape star s1"></span><span class="shape dot s2"></span>
+  <span class="shape star s3"></span><span class="shape dot s4"></span>
+  <span class="shape star s5"></span><span class="shape dot s6"></span>
+  <span class="shape star s7"></span>
+</div>
+<div class="weather-bar" id="weatherBar" role="status">
+  <span>❄️ <strong>Weather watch:</strong> Flurries possible tonight, but we're open regular hours tomorrow.
+  Any weather closing posts here and in <a href="announcements.html">announcements</a> by 6:00 AM.</span>
+  <button class="wb-close" id="wbClose" aria-label="Dismiss weather alert">×</button>
+</div>
+<header class="site-header" id="top">
+  <a class="brand" href="index.html">
+    <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="brand-logo">
+    <span class="brand-name">Kaleidoscope<br><em>of Learning</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="classrooms.html">Classrooms</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="parent-portal.html">Parents</a>
+    <a href="staff-portal.html">Staff</a>
+    <a href="contact.html">Contact</a>
+    <a href="enroll.html" class="nav-cta">Enroll</a>
+  </nav>
+  <div class="hdr-btns">
+    <button class="allmenu-btn" id="bigMenuBtn" aria-label="Open full site menu">☰ Menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="big-menu" id="bigMenu" aria-hidden="true">
+  <div class="big-menu-card">
+    <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+    <div class="bm-head">
+      <img src="assets/logo.png" alt="" class="bm-logo">
+      <p>Every page, one happy menu 🌈</p>
+    </div>
+    <div class="big-menu-grid">
+      <div class="bm-group">
+        <h4>Discover</h4>
+        <ul>
+        <li><a href="index.html">Home & Welcome</a></li>
+        <li><a href="about.html">About Us & Our History</a></li>
+        <li><a href="classrooms.html">Classroom Pages</a></li>
+        <li><a href="teachers.html">Teacher Profiles</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="tour.html">Virtual Daycare Tour</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Parents</h4>
+        <ul>
+        <li><a href="parent-portal.html">Parent Login Portal</a></li>
+        <li><a href="announcements.html">Parent Announcements</a></li>
+        <li><a href="calendar.html">Calendar of Events</a></li>
+        <li><a href="lunch-menu.html">Weekly Lunch Menu</a></li>
+        <li><a href="schedule.html">Daily Classroom Schedule</a></li>
+        <li><a href="tuition.html">Tuition & Payments</a></li>
+        <li><a href="birthdays.html">Birthday Calendar</a></li>
+        <li><a href="field-trips.html">Field Trip Information</a></li>
+        <li><a href="graduation.html">Graduation Ceremony</a></li>
+        <li><a href="newsletters.html">Weekly Newsletters</a></li>
+        <li><a href="report-cards.html">Student Report Cards</a></li>
+        <li><a href="activity-reports.html">Daily Activity Reports</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>For Staff</h4>
+        <ul>
+        <li><a href="staff-portal.html">Staff Login Portal</a></li>
+        <li><a href="dashboard.html">Director Dashboard</a></li>
+        <li><a href="attendance.html">Attendance Tracker</a></li>
+        <li><a href="schedule.html">Classroom Schedule</a></li>
+        <li><a href="activity-reports.html">Activity Reports</a></li>
+        </ul>
+      </div>
+      <div class="bm-group">
+        <h4>Join Us</h4>
+        <ul>
+        <li><a href="enroll.html">Enrollment Application</a></li>
+        <li><a href="jobs.html">Job Application</a></li>
+        <li><a href="teacher-enroll.html">Enrolling Teachers (Online)</a></li>
+        <li><a href="policies.html">Daycare Policies</a></li>
+        <li><a href="tour.html">Take a Virtual Tour</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+<section class="page-hero">
+  <span class="kicker kicker-multi">Now enrolling teachers</span>
+  <h1>Teach online, <span class="hl hl-magenta">from anywhere!</span></h1>
+  <p class="page-hero-sub">Kaleidoscope Of Learning is (pretend) enrolling online teachers for our big-kid classes, ages 8 and up. It's all make-believe, so this application happily goes nowhere. 🌈</p>
+</section>
+
+  <!-- STATUS TRACKER DEMO -->
+  <section class="section" style="max-width:960px;padding-bottom:0">
+    <div class="info-card c-blue" style="border-top-width:8px;margin-bottom:26px">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px">
+        <div>
+          <h3 style="font-size:1.4rem">📋 Teacher application review status</h3>
+          <p>Sample application <strong>#KOL-T2017 — Mr. Fig (Online Art Club, ages 8+)</strong></p>
+        </div>
+        <button class="btn btn-outline" type="button" onclick="window.print()">🖨️ Print Application</button>
+      </div>
+      <div class="status-track">
+        <div class="status-step done"><span class="status-dot">✓</span><strong>Submitted</strong><small>Dec 9, 10:02 AM</small></div>
+        <div class="status-arrow">→</div>
+        <div class="status-step current"><span class="status-dot">👀</span><strong>Under Review</strong><small>Ms. Aurora is watching his demo lesson</small></div>
+        <div class="status-arrow">→</div>
+        <div class="status-step"><span class="status-dot">🎉</span><strong>Approved</strong><small>Welcome to the teaching team!</small></div>
+      </div>
+      <div class="status-track" style="margin-top:10px;opacity:0.85">
+        <div class="status-step alt"><span class="status-dot">⏳</span><strong>Waitlisted</strong><small>Roster full — you're in line</small></div>
+        <div class="status-arrow">or</div>
+        <div class="status-step alt"><span class="status-dot">💌</span><strong>Denied</strong><small>Kind note + other options</small></div>
+      </div>
+      <p class="form-note" style="margin-top:16px">Every teacher application moves through: <strong>Submitted → Under Review →
+      Approved / Waitlisted / Denied</strong>. Teachers get an accepted-or-waitlisted notification by
+      email and text the moment a decision lands.</p>
+    </div>
+
+    <div class="card-grid grid-2" style="margin-bottom:26px">
+      <div class="notice-strip notice-green">
+        <span style="font-size:1.5rem">🎉</span>
+        <span><strong>Sample notification — Approved:</strong><br>
+        "Great news! Mr. Fig's application to teach Online Art Club has been <strong>approved</strong>!
+        Tap here to schedule your pretend onboarding call."</span>
+      </div>
+      <div class="notice-strip notice-yellow">
+        <span style="font-size:1.5rem">⏳</span>
+        <span><strong>Sample notification — Waitlisted:</strong><br>
+        "Online Art Club is fully staffed right now — you're <strong>#1 on the teacher waitlist</strong>.
+        We'll email you the second a class opens."</span>
+      </div>
+    </div>
+
+    <div class="info-card c-purple" style="border-top-width:8px;margin-bottom:26px">
+      <h3 style="font-size:1.3rem">💻 Onboarding call</h3>
+      <p>Once approved, new teachers book a 20-minute video onboarding call to tour the pretend
+      virtual classroom, meet Ms. Aurora, and pick up the official rainbow lanyard (clip-on, very official). Demo openings:</p>
+      <div class="card-grid grid-4" style="margin-top:14px">
+        <div class="info-card c-yellow" style="padding:16px;text-align:center"><strong>Mon Dec 14</strong><br>4:30 PM</div>
+        <div class="info-card c-green" style="padding:16px;text-align:center"><strong>Tue Dec 15</strong><br>5:00 PM</div>
+        <div class="info-card c-blue" style="padding:16px;text-align:center"><strong>Thu Dec 17</strong><br>4:30 PM</div>
+        <div class="info-card c-magenta" style="padding:16px;text-align:center"><strong>Fri Dec 18</strong><br>5:30 PM</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEACHER APPLICATION FORM -->
+  <section class="section" style="max-width:860px;padding-top:20px">
+    <div class="section-head">
+      <span class="kicker kicker-multi">The application</span>
+      <h2>Online teacher <span class="hl hl-blue">enrollment</span></h2>
+      <p style="color:var(--ink-soft)"><span class="demo-tag">Demo form</span> 100% pretend — a fun way to see what future teachers fill out.</p>
+    </div>
+    <div class="info-card c-magenta" style="border-top-width:8px">
+      <form class="demo-form" data-success="teacherSuccess">
+        <h3 style="font-size:1.2rem">🍎 About you</h3>
+        <div class="form-row">
+          <div class="field"><label for="tname">Full name</label>
+            <input id="tname" type="text" placeholder="e.g. Alex Rivera" required></div>
+          <div class="field"><label for="temail">Email</label>
+            <input id="temail" type="email" placeholder="you@example.com" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="tphone">Best phone</label>
+            <input id="tphone" type="tel" placeholder="(555) 000-0000" required></div>
+          <div class="field"><label for="tcity">City &amp; time zone</label>
+            <input id="tcity" type="text" placeholder="e.g. Jackson, MS (Central)" required></div>
+        </div>
+
+        <h3 style="font-size:1.2rem;margin-top:8px">🎨 What you'd love to teach</h3>
+        <div class="form-row">
+          <div class="field"><label for="tsubj">Favorite subject or club</label>
+            <select id="tsubj" required>
+              <option value="">Choose one…</option>
+              <option>Art Club</option>
+              <option>Story Time &amp; Reading</option>
+              <option>Science Experiments</option>
+              <option>Math Games</option>
+              <option>Music &amp; Sing-Along</option>
+              <option>Drama &amp; Improv</option>
+              <option>Coding for Kids</option>
+              <option>Something else wonderful</option>
+            </select></div>
+          <div class="field"><label for="tages">Ages you'd love to teach</label>
+            <select id="tages" required>
+              <option value="">Choose one…</option>
+              <option>Ages 8–9</option>
+              <option>Ages 10–11</option>
+              <option>Ages 12+</option>
+              <option>All big kids, 8 and up!</option>
+            </select></div>
+        </div>
+        <div class="field"><label>Days you could teach online</label>
+          <div class="day-checks">
+            <label><input type="checkbox" checked> Mon</label>
+            <label><input type="checkbox" checked> Tue</label>
+            <label><input type="checkbox" checked> Wed</label>
+            <label><input type="checkbox" checked> Thu</label>
+            <label><input type="checkbox" checked> Fri</label>
+            <label><input type="checkbox"> Sat</label>
+            <label><input type="checkbox"> Sun</label>
+          </div></div>
+        <div class="form-row">
+          <div class="field"><label for="thours">Best teaching hours</label>
+            <select id="thours" required>
+              <option value="">Choose one…</option>
+              <option>Mornings</option>
+              <option>Afternoons (after school)</option>
+              <option>Evenings</option>
+              <option>Weekends</option>
+            </select></div>
+          <div class="field"><label for="texp">Online teaching experience</label>
+            <select id="texp" required>
+              <option value="">Choose one…</option>
+              <option>Brand new — excited to learn!</option>
+              <option>Some tutoring or camp experience</option>
+              <option>Classroom teacher, new to online</option>
+              <option>Seasoned online teacher</option>
+            </select></div>
+        </div>
+
+        <h3 style="font-size:1.2rem;margin-top:8px">💻 Your tech setup</h3>
+        <div class="form-row">
+          <div class="field"><label for="tdevice">Teaching device</label>
+            <select id="tdevice" required>
+              <option value="">Choose one…</option>
+              <option>Laptop or desktop</option>
+              <option>Tablet</option>
+              <option>Phone (it counts!)</option>
+            </select></div>
+          <div class="field"><label for="tcam">Working camera &amp; mic</label>
+            <select id="tcam" required>
+              <option value="">Choose one…</option>
+              <option>Yes, both work great</option>
+              <option>Camera yes, mic is shy</option>
+              <option>Not yet — need help setting up</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="tspace">A quiet spot to teach from</label>
+          <input id="tspace" type="text" placeholder="e.g. kitchen table with a plant behind me"></div>
+
+        <h3 style="font-size:1.2rem;margin-top:8px">💛 The fun part</h3>
+        <div class="field"><label for="twhy">Why do you want to teach kids online?</label>
+          <textarea id="twhy" placeholder="Tell us your story…" required></textarea></div>
+        <div class="field"><label for="tlesson">Describe your dream 10-minute demo lesson</label>
+          <textarea id="tlesson" placeholder="e.g. We build a volcano out of baking soda and feelings…"></textarea></div>
+        <div class="field"><label for="tjoke">Your best kid-friendly joke (optional but encouraged)</label>
+          <input id="tjoke" type="text" placeholder="Why did the crayon cross the road?"></div>
+
+        <p class="form-note">By sending this pretend form you agree to absolutely nothing — it's a demo.
+        On a real site this would land on Ms. Aurora's desk with a happy ping. 🌈</p>
+        <button class="btn btn-primary btn-big" type="submit">Submit Teacher Application 🚀</button>
+      </form>
+      <div class="form-success" id="teacherSuccess">
+        <div class="big">🎉</div>
+        <h3>Teacher application submitted!</h3>
+        <p>Status: <span class="chip chip-blue">Submitted</span> → next stop, <strong>Under Review</strong>.
+        In a real daycare site, Ms. Aurora would watch your demo lesson and send your
+        accepted-or-waitlisted notification within two school days. Thanks for playing along!</p>
+        <p class="confetti">🎊 🌈 🎈 ⭐ 🎊</p>
+        <p style="margin-top:14px"><button class="btn btn-outline" type="button" onclick="window.print()">🖨️ Print Application</button></p>
+      </div>
+    </div>
+    <div class="card-grid grid-3" style="margin-top:30px">
+      <div class="info-card c-yellow"><div class="card-emoji">🧒</div><h3>Who you'd teach</h3><p>Our online classes welcome big kids, ages 8 and up.</p></div>
+      <div class="info-card c-green"><div class="card-emoji">🏠</div><h3>Teach from home</h3><p>Every class happens online — your classroom is wherever your laptop is.</p></div>
+      <div class="info-card c-purple"><div class="card-emoji">🖍️</div><h3>Also hiring in person</h3><p>Prefer crayons to cameras? See our <a href="jobs.html">in-person job openings</a>.</p></div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo">
+  <p class="footer-tag">Preschool &amp; After School</p>
+  <div class="footer-links">
+    <a href="enroll.html">Enroll</a><a href="teacher-enroll.html">Enrolling Teachers</a><a href="tuition.html">Tuition</a><a href="calendar.html">Calendar</a>
+    <a href="lunch-menu.html">Lunch Menu</a><a href="announcements.html">Announcements</a>
+    <a href="parent-portal.html">Parent Portal</a><a href="staff-portal.html">Staff Portal</a>
+    <a href="jobs.html">Jobs</a><a href="policies.html">Policies</a><a href="contact.html">Contact</a>
+  </div>
+  <p class="footer-contact">123 Rainbow Lane, Storybook Springs · (555) 012-KIDS · <a href="mailto:kaleidoscopeoflearningdaycare@gmail.com">kaleidoscopeoflearningdaycare@gmail.com</a><br>
+  Open Monday–Friday, 7:00 AM – 6:00 PM</p>
+  <p class="footer-copy">© 2026 Kaleidoscope Of Learning. Made with 💛 and every color of the rainbow.<br>
+  <span class="demo-note">A pretend daycare website — every name, date, and detail here is make-believe. 🎈</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

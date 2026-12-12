@@ -100,6 +100,7 @@
         <ul>
         <li><a href="enroll.html">Enrollment Application</a></li>
         <li><a href="jobs.html">Job Application</a></li>
+        <li><a href="teacher-enroll.html">Enrolling Teachers (Online)</a></li>
         <li><a href="policies.html">Daycare Policies</a></li>
         <li><a href="tour.html">Take a Virtual Tour</a></li>
         </ul>
@@ -113,6 +114,20 @@
   <h1>Let's get you <span class="hl hl-red">on the list!</span></h1>
   <p class="page-hero-sub">The full application below — it's all pretend, so if someone fills out a child application, it happily goes nowhere. 🌈</p>
 </section>
+
+  <section class="section" style="max-width:960px;padding-bottom:0">
+    <div class="info-card c-green" style="border-top-width:8px;margin-bottom:26px">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>
+          <h3 style="font-size:1.4rem">🗓️ Enrollment office hours</h3>
+          <p>Enrollment is <strong>open every day</strong> — every single one — <strong>except Friday, December 18</strong>,
+          when the enrollment office is closed for the Winter Talent Show dress rehearsal. 🎭
+          Applications sent that day get read first thing the next morning.</p>
+        </div>
+        <span id="enrollOpenChip" class="chip chip-green" style="font-size:1rem">Checking today's status…</span>
+      </div>
+    </div>
+  </section>
 
   <!-- STATUS TRACKER DEMO -->
   <section class="section" style="max-width:960px;padding-bottom:0">
@@ -315,7 +330,7 @@
   <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo">
   <p class="footer-tag">Preschool &amp; After School</p>
   <div class="footer-links">
-    <a href="enroll.html">Enroll</a><a href="tuition.html">Tuition</a><a href="calendar.html">Calendar</a>
+    <a href="enroll.html">Enroll</a><a href="teacher-enroll.html">Enrolling Teachers</a><a href="tuition.html">Tuition</a><a href="calendar.html">Calendar</a>
     <a href="lunch-menu.html">Lunch Menu</a><a href="announcements.html">Announcements</a>
     <a href="parent-portal.html">Parent Portal</a><a href="staff-portal.html">Staff Portal</a>
     <a href="jobs.html">Jobs</a><a href="policies.html">Policies</a><a href="contact.html">Contact</a>
@@ -327,5 +342,21 @@
 </footer>
 
 <script src="script.js"></script>
+<script>
+// Child enrollment office: open every day except Friday, December 18, 2026
+(function () {
+  var chip = document.getElementById('enrollOpenChip');
+  if (!chip) return;
+  var now = new Date();
+  var closed = now.getFullYear() === 2026 && now.getMonth() === 11 && now.getDate() === 18;
+  if (closed) {
+    chip.textContent = 'Closed today (Fri Dec 18) — back tomorrow!';
+    chip.classList.remove('chip-green');
+    chip.classList.add('chip-yellow');
+  } else {
+    chip.textContent = 'Open today — come on in!';
+  }
+})();
+</script>
 </body>
 </html>
