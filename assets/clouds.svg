@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <g fill="#ffffff">
+    <g opacity="0.9">
+      <ellipse cx="120" cy="120" rx="70" ry="34"/>
+      <ellipse cx="180" cy="105" rx="55" ry="40"/>
+      <ellipse cx="70" cy="108" rx="42" ry="26"/>
+      <rect x="55" y="115" width="160" height="30" rx="15"/>
+    </g>
+    <g opacity="0.75">
+      <ellipse cx="1250" cy="90" rx="80" ry="36"/>
+      <ellipse cx="1315" cy="72" rx="52" ry="38"/>
+      <ellipse cx="1195" cy="75" rx="40" ry="26"/>
+      <rect x="1180" y="85" width="170" height="30" rx="15"/>
+    </g>
+    <g opacity="0.85">
+      <ellipse cx="130" cy="470" rx="85" ry="38"/>
+      <ellipse cx="200" cy="450" rx="55" ry="42"/>
+      <ellipse cx="65" cy="455" rx="45" ry="28"/>
+      <rect x="55" y="465" width="180" height="32" rx="16"/>
+    </g>
+    <g opacity="0.7">
+      <ellipse cx="1270" cy="520" rx="75" ry="34"/>
+      <ellipse cx="1330" cy="500" rx="50" ry="38"/>
+      <ellipse cx="1210" cy="505" rx="42" ry="26"/>
+      <rect x="1200" y="515" width="165" height="30" rx="15"/>
+    </g>
+    <g opacity="0.8">
+      <ellipse cx="150" cy="820" rx="78" ry="35"/>
+      <ellipse cx="215" cy="802" rx="52" ry="38"/>
+      <ellipse cx="90" cy="806" rx="42" ry="26"/>
+      <rect x="80" y="815" width="168" height="30" rx="15"/>
+    </g>
+    <g opacity="0.65">
+      <ellipse cx="1245" cy="845" rx="82" ry="36"/>
+      <ellipse cx="1310" cy="825" rx="54" ry="40"/>
+      <ellipse cx="1185" cy="830" rx="44" ry="27"/>
+      <rect x="1175" y="840" width="172" height="30" rx="15"/>
+    </g>
+  </g>
+</svg>
