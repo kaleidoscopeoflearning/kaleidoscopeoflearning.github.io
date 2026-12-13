@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pretend Inbox | Kaleidoscope Of Learning</title>
-<meta name="description" content="A local-only pretend inbox for Kaleidoscope demo applications and shop activity.">
+<title>Inbox | Kaleidoscope Of Learning</title>
+<meta name="description" content="Purchases and applications saved locally in this browser.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,24 +34,24 @@
   <div class="hdr-btns"><a class="allmenu-btn" href="index.html">← Home</a></div>
 </header>
 <main>
-  <section class="page-hero"><span class="chip chip-purple">Pretend mail room</span><h1>Kaleidoscope <span class="shop-rainbow">Inbox</span></h1><p class="page-hero-sub">A local copy of pretend shop purchases, child enrollment applications, and hiring applications.</p></section>
-  <section class="inbox-wrap" aria-label="Pretend inbox">
-    <div class="inbox-warning"><strong>Play only.</strong> This is not a real daycare inbox. Do not enter real child, family, applicant, payment, or contact details. The entries live only in this browser on this device, are not sent to anyone, and can be seen by anyone who uses this browser.</div>
-    <div class="inbox-toolbar"><span class="inbox-count" id="inboxCount" aria-live="polite">Loading pretend entries…</span><button class="btn btn-outline" id="clearInbox" type="button">Clear this device's inbox</button></div>
+  <section class="page-hero"><span class="chip chip-purple">Staff inbox</span><h1>Kaleidoscope <span class="shop-rainbow">Inbox</span></h1><p class="page-hero-sub">Purchases, child enrollment applications, and hiring applications saved on this device.</p></section>
+  <section class="inbox-wrap" aria-label="Inbox">
+    <div class="inbox-warning">This inbox is stored only in this browser on this device. Entries are not sent to staff and can be seen by anyone who uses this browser. No payment is processed.</div>
+    <div class="inbox-toolbar"><span class="inbox-count" id="inboxCount" aria-live="polite">Loading entries…</span><button class="btn btn-outline" id="clearInbox" type="button">Clear this device's inbox</button></div>
     <div class="inbox-list" id="inboxList"></div>
   </section>
 </main>
-<footer class="site-footer"><img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo"><p class="footer-tag">Preschool &amp; After School</p><div class="footer-links"><a href="index.html">Home</a><a href="enroll.html">Enrollment</a><a href="teacher-enroll.html">Teacher applications</a><a href="jobs.html">Jobs</a><a href="shop.html">Shop</a></div><p class="footer-copy"><span class="demo-note">Pretend only. Entries stay in this browser on this device.</span></p></footer>
+<footer class="site-footer"><img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo"><p class="footer-tag">Preschool &amp; After School</p><div class="footer-links"><a href="index.html">Home</a><a href="enroll.html">Enrollment</a><a href="teacher-enroll.html">Teacher applications</a><a href="jobs.html">Jobs</a><a href="shop.html">Shop</a></div><p class="footer-copy">Entries stay in this browser on this device and are not sent to staff.</p></footer>
 <script>
 (function () {
   var key = 'kaleidoscopePretendInboxV1';
   var list = document.getElementById('inboxList');
   var count = document.getElementById('inboxCount');
   var titles = {
-    'pretend-purchase': 'Pretend shop purchase',
-    'child-enrollment': 'Pretend child enrollment application',
-    'job-application': 'Pretend job application',
-    'teacher-enrollment': 'Pretend teacher enrollment application'
+    'pretend-purchase': 'Shop purchase',
+    'child-enrollment': 'Child enrollment application',
+    'job-application': 'Job application',
+    'teacher-enrollment': 'Teacher enrollment application'
   };
   function readEntries() {
     try { return JSON.parse(localStorage.getItem(key) || '[]'); }
@@ -60,12 +60,12 @@
   function render() {
     var stored = readEntries();
     var entries = (Array.isArray(stored) ? stored : []).filter(function (entry) { return entry && typeof entry === 'object'; }).sort(function (a, b) { return (b.createdAt || '').localeCompare(a.createdAt || ''); });
-    count.textContent = entries.length + (entries.length === 1 ? ' pretend entry on this device' : ' pretend entries on this device');
+    count.textContent = entries.length + (entries.length === 1 ? ' entry on this device' : ' entries on this device');
     list.replaceChildren();
     if (!entries.length) {
       var empty = document.createElement('div');
       empty.className = 'inbox-empty';
-      empty.textContent = 'No pretend entries yet. Try a demo application or add a tee to the pretend cart and press Pretend buy.';
+      empty.textContent = 'No entries yet. Submit an application or add a tee to the cart.';
       list.appendChild(empty);
       return;
     }
@@ -73,7 +73,7 @@
       var card = document.createElement('article');
       card.className = 'inbox-entry';
       var heading = document.createElement('h2');
-      heading.textContent = titles[entry.type] || 'Pretend entry';
+      heading.textContent = titles[entry.type] || 'Entry';
       card.appendChild(heading);
       var time = document.createElement('time');
       var date = new Date(entry.createdAt);
@@ -98,7 +98,7 @@
   }
   document.getElementById('clearInbox').addEventListener('click', function () {
     if (!readEntries().length) return;
-    if (window.confirm('Clear all pretend entries saved in this browser?')) {
+    if (window.confirm('Clear all entries saved in this browser?')) {
       localStorage.removeItem(key); render();
     }
   });

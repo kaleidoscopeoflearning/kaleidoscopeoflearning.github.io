@@ -10,7 +10,7 @@
   function render(message) {
     const total = [...cart.values()].reduce((sum, qty) => sum + qty, 0);
     count.textContent = total;
-    status.textContent = total ? `${message} Pretend total: $${total * 10}.` : message;
+    status.textContent = total ? `${message} Total: $${total * 10}.` : message;
     items.replaceChildren(...[...cart].map(([name, qty]) => {
       const item = document.createElement('li');
       item.textContent = `${name} × ${qty}`;
@@ -32,7 +32,7 @@
   clear.addEventListener('click', () => {
     cart.clear();
     panel.querySelector('summary').focus();
-    render('Your pretend cart is empty.');
+    render('Your cart is empty.');
   });
   buy.addEventListener('click', () => {
     if (!cart.size) return;
@@ -47,16 +47,16 @@
         createdAt: new Date().toISOString(),
         fields: [
           { label: 'Items', value: itemsBought.join(', ') },
-          { label: 'Pretend total', value: `$${quantity * 10}` }
+          { label: 'Total', value: `$${quantity * 10}` }
         ]
       });
       localStorage.setItem(key, JSON.stringify(entries));
     } catch (error) {
-      render('This browser could not save a pretend inbox copy. No real order or payment was made.');
+      render('This browser could not save the inbox copy. No payment was processed.');
       return;
     }
     cart.clear();
     panel.open = true;
-    render('Thank you for shopping with us! This is just a fake, no card info needed.');
+    render('Thank you for shopping with us!');
   });
 })();

@@ -66,7 +66,7 @@
     });
   }
 
-  // demo forms: pretend submit with a happy success card
+  // intake forms: save selected fields on this device
   document.querySelectorAll('form.demo-form').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -100,7 +100,7 @@
           var notice = document.createElement('p');
           notice.className = 'form-note';
           notice.setAttribute('role', 'alert');
-          notice.textContent = 'This browser could not save the pretend entry. Nothing was sent anywhere.';
+          notice.textContent = 'This browser could not save the entry. Submissions are not sent to staff.';
           form.insertBefore(notice, form.querySelector('button[type="submit"]'));
           return;
         }
@@ -114,7 +114,7 @@
     });
   });
 
-  // demo logins: any friendly credentials open the pretend dashboard
+  // portal sign-in
   document.querySelectorAll('form.demo-login').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -141,7 +141,7 @@
     });
   }
 
-  // demo payment modal
+  // payment modal
   var payOpen = document.querySelectorAll('[data-pay-open]');
   var payModal = document.getElementById('payModal');
   var payClose = document.getElementById('payClose');
