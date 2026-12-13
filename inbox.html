@@ -58,7 +58,8 @@
     catch (error) { return []; }
   }
   function render() {
-    var entries = readEntries().sort(function (a, b) { return (b.createdAt || '').localeCompare(a.createdAt || ''); });
+    var stored = readEntries();
+    var entries = (Array.isArray(stored) ? stored : []).filter(function (entry) { return entry && typeof entry === 'object'; }).sort(function (a, b) { return (b.createdAt || '').localeCompare(a.createdAt || ''); });
     count.textContent = entries.length + (entries.length === 1 ? ' pretend entry on this device' : ' pretend entries on this device');
     list.replaceChildren();
     if (!entries.length) {

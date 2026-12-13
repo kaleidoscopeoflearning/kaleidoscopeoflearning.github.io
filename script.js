@@ -71,17 +71,25 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (form.dataset.inboxType) {
+        var allowed = {
+          'child-enrollment': ['start', 'room', 'ftpt', 'care'],
+          'job-application': ['jrole', 'jexp'],
+          'teacher-enrollment': ['tsubj', 'tages', 'thours', 'texp', 'tdevice', 'tcam']
+        }[form.dataset.inboxType] || [];
         var fields = [];
         form.querySelectorAll('input:not([type="checkbox"]), select, textarea').forEach(function (control) {
-          if (!control.value) return;
+          if (!control.value || allowed.indexOf(control.id) === -1) return;
           var label = control.id ? form.querySelector('label[for="' + control.id + '"]') : null;
           fields.push({ label: label ? label.textContent.trim() : (control.name || control.id || 'Answer'), value: control.value });
         });
         form.querySelectorAll('.day-checks').forEach(function (group) {
+          var field = group.closest('.field');
+          var title = field && field.querySelector(':scope > label');
+          if (!title || form.dataset.inboxType === 'child-enrollment') return;
           var chosen = Array.from(group.querySelectorAll('input[type="checkbox"]:checked')).map(function (box) {
             return box.closest('label').textContent.trim();
           });
-          if (chosen.length) fields.push({ label: group.closest('.field').querySelector(':scope > label').textContent.trim(), value: chosen.join(', ') });
+          if (chosen.length) fields.push({ label: title.textContent.trim(), value: chosen.join(', ') });
         });
         try {
           var key = 'kaleidoscopePretendInboxV1';
