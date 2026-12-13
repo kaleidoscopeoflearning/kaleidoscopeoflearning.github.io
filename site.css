@@ -413,3 +413,34 @@
   transition: transform .18s ease;
 }
 .poster-wrap:hover .poster-img { transform: scale(1.02) rotate(-0.4deg); }
+
+/* ---------- pretend Kaleidoscope shop ---------- */
+.shop-hero { padding-bottom: 18px; }
+.shop-rainbow { color: var(--sky-dark); }
+.shop-demo { display: inline-block; margin: 15px auto 0; color: #624d00; background: #fff5bf; border: 2px dashed #e2ba16; border-radius: 999px; padding: 5px 14px; font-weight: 700; }
+.shop-shelf { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto 42px; background: rgba(255,255,255,.96); border-radius: var(--radius); box-shadow: var(--shadow); }
+.shop-shelf h2 { text-align: center; margin-bottom: 22px; }
+.shop-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.shop-card { overflow: hidden; border: 3px solid #dbe7ef; border-radius: var(--radius); box-shadow: var(--shadow); background: #fff; }
+.shop-card-green { border-top: 8px solid var(--green); }
+.shop-card-blue { border-top: 8px solid var(--sky); }
+.shop-card-white { border-top: 8px solid var(--purple); }
+.shop-card > img { display: block; width: 100%; aspect-ratio: 1/1; object-fit: cover; background: #f5f9fc; }
+.shop-card-body { padding: 16px; }
+.shop-card-heading { display: flex; justify-content: space-between; align-items: start; gap: 10px; }
+.shop-card-heading h3 { font-size: 1.1rem; }
+.shop-price { color: var(--navy); font-weight: 800; white-space: nowrap; }
+.shop-card-body p { color: var(--ink-soft); margin: 8px 0 14px; }
+.shop-swatch { display: inline-block; width: 13px; height: 13px; border-radius: 50%; vertical-align: -1px; margin-right: 7px; border: 1px solid #789; }
+.shop-swatch-green { background: #4caf50; }.shop-swatch-blue { background: #2196f3; }.shop-swatch-white { background: #fff; }
+.shop-card .btn { width: 100%; cursor: pointer; }
+.shop-cart { max-width: 680px; margin: 28px auto 0; padding: 17px 20px; background: #f3f9ff; border: 3px solid #b9d9ed; border-radius: var(--radius); }
+.shop-cart summary { cursor: pointer; color: var(--navy); font: 1.2rem "Chelsea Market", cursive; }
+.shop-count { display: inline-grid; place-items: center; min-width: 28px; min-height: 28px; padding: 0 6px; margin-left: 6px; border-radius: 999px; background: var(--sky); color: white; font: bold 1rem Arial,sans-serif; }
+#cart-status { margin: 12px 0 5px; }
+#cart-items { margin: 0 0 12px 22px; }
+.shop-clear,.shop-buy { cursor: pointer; border: 2px solid var(--navy-soft); border-radius: 8px; padding: 9px 15px; margin: 6px 8px 0 0; font: 700 1rem Arial,sans-serif; background: var(--sky); color: #fff; }
+.shop-clear { background: #fff; color: var(--navy); }
+.shop-buy:disabled { opacity: .5; cursor: not-allowed; }
+@media (max-width: 760px) { .shop-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .shop-grid { grid-template-columns: 1fr; } .shop-shelf { margin-left: 10px; margin-right: 10px; padding: 28px 14px; } }
