@@ -49,64 +49,59 @@
 </header>
 
 <div class="big-menu" id="bigMenu" aria-hidden="true">
-  <div class="big-menu-card">
-    <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
-    <div class="bm-head">
-      <img src="assets/logo.png" alt="" class="bm-logo">
-      <p>Every page, one happy menu 🌈</p>
-    </div>
-    <div class="big-menu-grid">
-      <div class="bm-group">
-        <h4>Discover</h4>
-        <ul>
-        <li><a href="index.html">Home & Welcome</a></li>
-        <li><a href="about.html">About Us & Our History</a></li>
-        <li><a href="classrooms.html">Classroom Pages</a></li>
-        <li><a href="teachers.html">Teacher Profiles</a></li>
-        <li><a href="gallery.html">Photo Gallery</a></li>
-        <li><a href="tour.html">Virtual Daycare Tour</a></li>
+  <nav class="drawer" aria-label="Full site menu">
+    <img src="assets/logo.png" alt="Kaleidoscope Of Learning" class="drawer-logo">
+    <ul class="drawer-list">
+      <li><a class="dr-link" href="index.html">Home</a></li>
+      <li><a class="dr-link" href="about.html">All About Us</a></li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>Enrollment</button>
+        <ul class="dr-sub">
+          <li><a href="enroll.html">Enrollment Application</a></li>
+          <li><a href="teacher-enroll.html">Enrolling Teachers (Online)</a></li>
+          <li><a href="tuition.html">Tuition &amp; Payments</a></li>
+          <li><a href="jobs.html">Job Application</a></li>
         </ul>
-      </div>
-      <div class="bm-group">
-        <h4>For Parents</h4>
-        <ul>
-        <li><a href="parent-portal.html">Parent Login Portal</a></li>
-        <li><a href="announcements.html">Parent Announcements</a></li>
-        <li><a href="calendar.html">Calendar of Events</a></li>
-        <li><a href="lunch-menu.html">Weekly Lunch Menu</a></li>
-        <li><a href="schedule.html">Daily Classroom Schedule</a></li>
-        <li><a href="tuition.html">Tuition & Payments</a></li>
-        <li><a href="birthdays.html">Birthday Calendar</a></li>
-        <li><a href="field-trips.html">Field Trip Information</a></li>
-        <li><a href="graduation.html">Graduation Ceremony</a></li>
-        <li><a href="newsletters.html">Weekly Newsletters</a></li>
-        <li><a href="report-cards.html">Student Report Cards</a></li>
-        <li><a href="activity-reports.html">Daily Activity Reports</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
+      </li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>Discover</button>
+        <ul class="dr-sub">
+          <li><a href="classrooms.html">Classroom Pages</a></li>
+          <li><a href="teachers.html">Teacher Profiles</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="tour.html">Virtual Daycare Tour</a></li>
+          <li><a href="policies.html">Daycare Policies</a></li>
         </ul>
-      </div>
-      <div class="bm-group">
-        <h4>For Staff</h4>
-        <ul>
-        <li><a href="staff-portal.html">Staff Login Portal</a></li>
-        <li><a href="dashboard.html">Principal Dashboard</a></li>
-        <li><a href="attendance.html">Attendance Tracker</a></li>
-        <li><a href="schedule.html">Classroom Schedule</a></li>
-        <li><a href="activity-reports.html">Activity Reports</a></li>
+      </li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>For Parents</button>
+        <ul class="dr-sub">
+          <li><a href="parent-portal.html">Parent Login Portal</a></li>
+          <li><a href="announcements.html">Parent Announcements</a></li>
+          <li><a href="calendar.html">Calendar of Events</a></li>
+          <li><a href="lunch-menu.html">Weekly Lunch Menu</a></li>
+          <li><a href="schedule.html">Daily Classroom Schedule</a></li>
+          <li><a href="birthdays.html">Birthday Calendar</a></li>
+          <li><a href="field-trips.html">Field Trip Information</a></li>
+          <li><a href="graduation.html">Graduation Ceremony</a></li>
+          <li><a href="newsletters.html">Weekly Newsletters</a></li>
+          <li><a href="report-cards.html">Student Report Cards</a></li>
+          <li><a href="activity-reports.html">Daily Activity Reports</a></li>
         </ul>
-      </div>
-      <div class="bm-group">
-        <h4>Join Us</h4>
-        <ul>
-        <li><a href="enroll.html">Enrollment Application</a></li>
-        <li><a href="jobs.html">Job Application</a></li>
-        <li><a href="teacher-enroll.html">Enrolling Teachers (Online)</a></li>
-        <li><a href="policies.html">Daycare Policies</a></li>
-        <li><a href="tour.html">Take a Virtual Tour</a></li>
+      </li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>For Staff</button>
+        <ul class="dr-sub">
+          <li><a href="staff-portal.html">Staff Login Portal</a></li>
+          <li><a href="dashboard.html">Principal Dashboard</a></li>
+          <li><a href="attendance.html">Attendance Tracker</a></li>
         </ul>
-      </div>
-    </div>
-  </div>
+      </li>
+      <li><a class="dr-link" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+</div>
 </div>
 <main>
 <section class="page-hero">

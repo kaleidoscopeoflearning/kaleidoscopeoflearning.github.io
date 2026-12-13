@@ -1,19 +1,6 @@
 // Kaleidoscope Of Learning — shared site behaviors
 (function () {
-  // small nav (mobile)
-  var menuBtn = document.getElementById('menuBtn');
-  var nav = document.getElementById('nav');
-  if (menuBtn && nav) {
-    menuBtn.addEventListener('click', function () {
-      var open = nav.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-    nav.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') nav.classList.remove('open');
-    });
-  }
-
-  // big "all pages" menu
+  // big "all pages" drawer menu (navy slide-in, like kaleidoscopeoflearning.com)
   var bigBtn = document.getElementById('bigMenuBtn');
   var bigMenu = document.getElementById('bigMenu');
   var bigClose = document.getElementById('bigMenuClose');
@@ -27,12 +14,44 @@
   if (bigClose) bigClose.addEventListener('click', function () { setBig(false); });
   if (bigMenu) {
     bigMenu.addEventListener('click', function (e) {
-      if (e.target === bigMenu || e.target.tagName === 'A') setBig(false);
+      if (e.target === bigMenu || e.target.closest('a')) setBig(false);
     });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') setBig(false);
     });
   }
+
+  // mobile hamburger opens the same drawer
+  var menuBtn = document.getElementById('menuBtn');
+  if (menuBtn) {
+    menuBtn.addEventListener('click', function () {
+      menuBtn.setAttribute('aria-expanded', 'true');
+      setBig(true);
+    });
+  }
+
+  // drawer "+" groups open/close
+  document.querySelectorAll('.dr-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var group = btn.closest('.dr-group');
+      var open = group.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // highlight the current page and open its group
+  var here = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('#bigMenu a[href]').forEach(function (a) {
+    if (a.getAttribute('href') === here) {
+      a.classList.add('active');
+      var g = a.closest('.dr-group');
+      if (g) {
+        g.classList.add('open');
+        var t = g.querySelector('.dr-toggle');
+        if (t) t.setAttribute('aria-expanded', 'true');
+      }
+    }
+  });
 
   // weather bar dismiss (remembered for the session)
   var wb = document.getElementById('weatherBar');
