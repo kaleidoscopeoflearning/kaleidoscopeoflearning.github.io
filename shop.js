@@ -36,6 +36,25 @@
   });
   buy.addEventListener('click', () => {
     if (!cart.size) return;
+    try {
+      const key = 'kaleidoscopePretendInboxV1';
+      const entries = JSON.parse(localStorage.getItem(key) || '[]');
+      const itemsBought = [...cart].map(([name, qty]) => `${name} × ${qty}`);
+      const quantity = [...cart.values()].reduce((sum, qty) => sum + qty, 0);
+      entries.push({
+        id: String(Date.now()) + Math.random().toString(16).slice(2),
+        type: 'pretend-purchase',
+        createdAt: new Date().toISOString(),
+        fields: [
+          { label: 'Items', value: itemsBought.join(', ') },
+          { label: 'Pretend total', value: `$${quantity * 10}` }
+        ]
+      });
+      localStorage.setItem(key, JSON.stringify(entries));
+    } catch (error) {
+      render('This browser could not save a pretend inbox copy. No real order or payment was made.');
+      return;
+    }
     cart.clear();
     panel.open = true;
     render('Thank you for shopping with us! This is just a fake, no card info needed.');

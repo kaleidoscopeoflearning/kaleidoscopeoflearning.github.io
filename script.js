@@ -70,6 +70,33 @@
   document.querySelectorAll('form.demo-form').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (form.dataset.inboxType) {
+        var fields = [];
+        form.querySelectorAll('input:not([type="checkbox"]), select, textarea').forEach(function (control) {
+          if (!control.value) return;
+          var label = control.id ? form.querySelector('label[for="' + control.id + '"]') : null;
+          fields.push({ label: label ? label.textContent.trim() : (control.name || control.id || 'Answer'), value: control.value });
+        });
+        form.querySelectorAll('.day-checks').forEach(function (group) {
+          var chosen = Array.from(group.querySelectorAll('input[type="checkbox"]:checked')).map(function (box) {
+            return box.closest('label').textContent.trim();
+          });
+          if (chosen.length) fields.push({ label: group.closest('.field').querySelector(':scope > label').textContent.trim(), value: chosen.join(', ') });
+        });
+        try {
+          var key = 'kaleidoscopePretendInboxV1';
+          var entries = JSON.parse(localStorage.getItem(key) || '[]');
+          entries.push({ id: String(Date.now()) + Math.random().toString(16).slice(2), type: form.dataset.inboxType, createdAt: new Date().toISOString(), fields: fields });
+          localStorage.setItem(key, JSON.stringify(entries));
+        } catch (err) {
+          var notice = document.createElement('p');
+          notice.className = 'form-note';
+          notice.setAttribute('role', 'alert');
+          notice.textContent = 'This browser could not save the pretend entry. Nothing was sent anywhere.';
+          form.insertBefore(notice, form.querySelector('button[type="submit"]'));
+          return;
+        }
+      }
       form.style.display = 'none';
       var ok = document.getElementById(form.dataset.success || 'formSuccess');
       if (ok) {
