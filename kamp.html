@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kamp Kaleidoscope | Kaleidoscope Of Learning</title>
+<meta name="description" content="Kamp Kaleidoscope summer camp - arts and crafts, outdoor games, STEAM projects, and field trips for ages 5 to 12.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="shapes" aria-hidden="true">
+  <span class="shape star s1"></span><span class="shape dot s2"></span>
+  <span class="shape star s3"></span><span class="shape dot s4"></span>
+  <span class="shape star s5"></span><span class="shape dot s6"></span>
+  <span class="shape star s7"></span>
+</div>
+<div class="weather-bar" id="weatherBar" role="status">
+  <span>❄️ <strong>Weather watch:</strong> Flurries possible tonight, but we're open regular hours tomorrow.
+  Any weather closing posts here and in <a href="announcements.html">announcements</a> by 6:00 AM.</span>
+  <button class="wb-close" id="wbClose" aria-label="Dismiss weather alert">×</button>
+</div>
+<header class="site-header" id="top">
+  <a class="brand" href="index.html">
+    <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="brand-logo">
+    <span class="brand-name">Kaleidoscope<br><em>of Learning</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="classrooms.html">Classrooms</a>
+    <a href="calendar.html">Calendar</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="parent-portal.html">Parents</a>
+    <a href="staff-portal.html">Staff</a>
+    <a href="contact.html">Contact</a>
+    <a href="shop.html">Shop</a>
+    <a href="inbox.html">Inbox</a><a href="enroll.html" class="nav-cta">Enroll</a>
+  </nav>
+  <div class="hdr-btns">
+    <button class="allmenu-btn" id="bigMenuBtn" aria-label="Open full site menu">☰ Menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="big-menu" id="bigMenu" aria-hidden="true">
+  <nav class="drawer" aria-label="Full site menu">
+    <img src="assets/logo.png" alt="Kaleidoscope Of Learning" class="drawer-logo">
+    <ul class="drawer-list">
+      <li><a class="dr-link" href="index.html">Home</a></li>
+      <li><a class="dr-link" href="inbox.html">Inbox</a></li>
+      <li><a class="dr-link" href="about.html">All About Us</a></li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>Enrollment</button>
+        <ul class="dr-sub">
+          <li><a href="enroll.html">Enrollment Application</a></li><li><a href="afterschool.html">Afterschool Application</a></li><li><a href="preschool.html">Preschool Application</a></li>
+          <li><a href="teacher-enroll.html">Enrolling Teachers (Online)</a></li>
+          <li><a href="tuition.html">Tuition &amp; Payments</a></li>
+          <li><a href="jobs.html">Job Application</a></li>
+        </ul>
+      </li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>Discover</button>
+        <ul class="dr-sub">
+          <li><a href="classrooms.html">Classroom Pages</a></li>
+          <li><a href="teachers.html">Principal Profile</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="tour.html">Virtual Daycare Tour</a></li>
+          <li><a href="policies.html">Daycare Policies</a></li><li><a href="handbook.html">Family Handbook</a></li><li><a href="activities.html">Activities &amp; Sports</a></li><li><a href="features.html">Exclusive Features</a></li><li><a href="kamp.html">Kamp Kaleidoscope</a></li>
+        </ul>
+      </li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>For Parents</button>
+        <ul class="dr-sub">
+          <li><a href="parent-portal.html">Parent Login Portal</a></li>
+          <li><a href="announcements.html">Parent Announcements</a></li>
+          <li><a href="calendar.html">Calendar of Events</a></li>
+          <li><a href="lunch-menu.html">Weekly Lunch Menu</a></li>
+          <li><a href="schedule.html">Daily Classroom Schedule</a></li>
+          <li><a href="birthdays.html">Birthday Calendar</a></li>
+          <li><a href="field-trips.html">Field Trip Information</a></li>
+          <li><a href="graduation.html">Graduation Ceremony</a></li>
+          <li><a href="newsletters.html">Weekly Newsletters</a></li>
+          <li><a href="report-cards.html">Student Report Cards</a></li>
+          <li><a href="activity-reports.html">Daily Activity Reports</a></li>
+        </ul>
+      </li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>For Staff</button>
+        <ul class="dr-sub">
+          <li><a href="staff-portal.html">Staff Login Portal</a></li>
+          <li><a href="dashboard.html">Principal Dashboard</a></li>
+          <li><a href="attendance.html">Attendance Tracker</a></li>
+        </ul>
+      </li>
+      <li><a class="dr-link" href="shop.html">Shop</a></li>
+      <li><a class="dr-link" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+</div>
+</div>
+<main>
+<section class="page-hero">
+  <span class="kicker kicker-multi">Summer camp</span>
+  <h1>Kamp Kaleidoscope <span class="hl hl-orange">is back!</span></h1>
+  <p class="page-hero-sub">Looking for a fun, safe, and exciting place for your child this summer? You just found it.</p>
+</section>
+  <section class="section" style="max-width:900px">
+    <div class="about-grid" style="margin-bottom:34px">
+      <div class="about-text">
+        <h3 style="font-size:1.4rem;margin-bottom:14px">🏕️ At Kamp Kaleidoscope, your child will enjoy:</h3>
+        <ul style="line-height:2">
+          <li>🎨 Creative arts &amp; crafts</li>
+          <li>⚽ Outdoor games &amp; sports</li>
+          <li>🔬 Hands-on S.T.E.A.M. projects</li>
+          <li>🚌 Field trips &amp; unforgettable memories</li>
+        </ul>
+        <p style="margin-top:12px">We focus on learning, growth, and FUN all summer long.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-star" aria-hidden="true">★</div>
+        <h3>Good to know</h3>
+        <p>For ages 5 to 12, right here at Kaleidoscope Of Learning, 123 Rainbow Lane.
+        Camp runs every weekday, 7:00 AM to 6:00 PM, all summer.</p>
+        <a class="card-link" href="enroll.html" style="color:#fff">Secure your child's spot →</a>
+      </div>
+    </div>
+    <div class="info-card c-orange" style="border-top-width:8px;text-align:center">
+      <h3>☀️ Spots are limited - don't wait!</h3>
+      <p>Because summer should be more than just staying home. It should be a summer they talk
+      about all the way to fifth grade.</p>
+      <p style="margin-top:12px"><a class="btn btn-primary" href="enroll.html">Enroll for Kamp →</a>
+      <a class="btn btn-outline" href="afterschool.html">Afterschool application →</a></p>
+    </div>
+    <p class="form-note" style="text-align:center;margin-top:14px">Applications submitted on this site save on this device only and are not sent to staff.</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo">
+  <p class="footer-tag">Preschool &amp; After School</p>
+  <div class="footer-links">
+    <a href="enroll.html">Enroll</a><a href="teacher-enroll.html">Enrolling Teachers</a><a href="tuition.html">Tuition</a><a href="calendar.html">Calendar</a>
+    <a href="lunch-menu.html">Lunch Menu</a><a href="announcements.html">Announcements</a>
+    <a href="parent-portal.html">Parent Portal</a><a href="staff-portal.html">Staff Portal</a>
+    <a href="jobs.html">Jobs</a><a href="policies.html">Policies</a><a href="handbook.html">Handbook</a><a href="kamp.html">Kamp</a><a href="activities.html">Activities</a><a href="features.html">Features</a><a href="contact.html">Contact</a>
+    <a href="shop.html">Shop</a>
+  <a href="inbox.html">Inbox</a></div>
+  <p class="footer-contact">123 Rainbow Lane, Storybook Springs · (555) 012-KIDS · <a href="mailto:kaleidoscopeoflearningdaycare@gmail.com">kaleidoscopeoflearningdaycare@gmail.com</a><br>
+  Open Monday–Friday, 7:00 AM – 6:00 PM</p>
+  <p class="footer-copy">© 2026 Kaleidoscope Of Learning. Made with 💛 and every color of the rainbow.<br></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
