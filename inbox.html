@@ -24,6 +24,7 @@
 .inbox-entry button{margin-top:16px}
 .inbox-empty{background:#f4faff;border:2px dashed #a8cde7;border-radius:14px;padding:30px;text-align:center;color:#3f6078}
 .inbox-count{font-weight:700;color:#174b70}
+.inbox-login{max-width:540px;margin:24px auto 36px;padding:24px;background:#fff;border:3px solid #4b68d1;border-radius:18px;box-shadow:0 8px 24px #0b3c6018}.inbox-login h2{margin:0 0 8px}.inbox-login .field{margin:14px 0}.inbox-login input{width:100%;padding:12px;border:2px solid #b8cce0;border-radius:10px;font:inherit}.inbox-login-error{color:#a21d35;font-weight:700;min-height:1.5em}
 @media(max-width:520px){.inbox-entry dl{grid-template-columns:1fr;gap:3px}.inbox-entry dd{margin-bottom:8px}}
 </style>
 </head>
@@ -36,9 +37,19 @@
 <main>
   <section class="page-hero"><span class="chip chip-purple">Staff inbox</span><h1>Kaleidoscope <span class="shop-rainbow">Inbox</span></h1><p class="page-hero-sub">Purchases, child enrollment applications, and hiring applications saved on this device.</p></section>
   <section class="inbox-wrap" aria-label="Inbox">
-    <div class="inbox-warning">This inbox is stored only in this browser on this device. Entries are not sent to staff and can be seen by anyone who uses this browser. No payment is processed.</div>
-    <div class="inbox-toolbar"><span class="inbox-count" id="inboxCount" aria-live="polite">Loading entries…</span><button class="btn btn-outline" id="clearInbox" type="button">Clear this device's inbox</button></div>
-    <div class="inbox-list" id="inboxList"></div>
+    <div class="inbox-login" id="inboxLoginPanel">
+      <h2>Principal Badge Sign In</h2><p>Enter your badge number and password to view the inbox.</p>
+      <form id="inboxLoginForm">
+        <div class="field"><label for="inboxBadge">Badge number</label><input id="inboxBadge" autocomplete="username" required></div>
+        <div class="field"><label for="inboxPassword">Password</label><input id="inboxPassword" type="password" autocomplete="current-password" required></div>
+        <button class="btn btn-primary" type="submit">Open Inbox</button><p class="inbox-login-error" id="inboxLoginError" role="alert"></p>
+      </form>
+    </div>
+    <div id="inboxProtected" hidden>
+      <div class="inbox-warning">This inbox is stored only in this browser on this device. Entries are not sent to staff and can be seen by anyone who uses this browser. No payment is processed.</div>
+      <div class="inbox-toolbar"><span class="inbox-count" id="inboxCount" aria-live="polite">Loading entries…</span><button class="btn btn-outline" id="clearInbox" type="button">Clear this device's inbox</button></div>
+      <div class="inbox-list" id="inboxList"></div>
+    </div>
   </section>
 </main>
 <footer class="site-footer"><img src="assets/logo.png" alt="Kaleidoscope Of Learning logo" class="footer-logo"><p class="footer-tag">Preschool &amp; After School</p><div class="footer-links"><a href="index.html">Home</a><a href="enroll.html">Enrollment</a><a href="teacher-enroll.html">Teacher applications</a><a href="jobs.html">Jobs</a><a href="shop.html">Shop</a></div><p class="footer-copy">Entries stay in this browser on this device and are not sent to staff.</p></footer>
@@ -103,7 +114,25 @@
     }
   });
   window.addEventListener('storage', render);
-  render();
+  var loginForm = document.getElementById('inboxLoginForm');
+  var protectedInbox = document.getElementById('inboxProtected');
+  function unlockInbox() {
+    document.getElementById('inboxLoginPanel').hidden = true;
+    protectedInbox.hidden = false;
+    render();
+  }
+  loginForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var badge = document.getElementById('inboxBadge').value.trim();
+    var password = document.getElementById('inboxPassword').value;
+    if (badge !== 'KOL-001' || password !== 'Handprint2026') {
+      document.getElementById('inboxLoginError').textContent = 'Badge number or password is incorrect.';
+      return;
+    }
+    sessionStorage.setItem('kolInboxUnlocked', '1');
+    unlockInbox();
+  });
+  if (sessionStorage.getItem('kolInboxUnlocked') === '1') unlockInbox();
 })();
 </script>
 </body>
